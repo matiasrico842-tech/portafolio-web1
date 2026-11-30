@@ -19,3 +19,22 @@ Proyecto final de la asignatura **Desarrollo Web I**, desarrollado en equipo rec
 
 - **Repositorio en GitHub:** `https://github.com/matiasrico842-tech/portafolio-web1`
 - **Sitio publicado en GitHub Pages:** `https://matiasrico842-tech.github.io/portafolio-web1/`
+
+## Portafolio de Farid
+
+La página `estudiante2/index.html` reúne 13 entregas organizadas por tema. Incluye búsqueda, filtros, páginas de detalle, vistas de los proyectos HTML, informes PDF y Word y descargas de las entregas originales.
+
+- `estudiante2/actividades/`: páginas de los trabajos y sus recursos.
+- `estudiante2/css/portafolio.css`: estilos de la página individual.
+- `estudiante2/js/portafolio.js`: búsqueda y filtros por tema.
+- `estudiante2/descargas/`: una copia descargable de cada entrega.
+
+Los trabajos 11 y 12 incluyen los enlaces originales a los repositorios de GitHub. El trabajo 4 corresponde al portafolio grupal. Las páginas de práctica mantienen su contenido y se corrigieron las rutas necesarias para publicarlas en GitHub Pages.
+
+### Ver el sitio
+
+Abrir `index.html` desde la carpeta del proyecto o visitar el enlace de GitHub Pages. Bootstrap está incluido en el repositorio. Los enlaces externos y las imágenes alojadas en otros sitios requieren conexión a Internet.
+
+### Colaboración
+
+Cada integrante desarrolla y registra sus cambios en su propia rama. Los cambios se revisan antes de integrarlos a `main`. El historial del repositorio es la evidencia de los commits y de la colaboración.

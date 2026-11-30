@@ -1,0 +1,120 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    margin: 0;
+}
+
+/* Menú */
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    font-size: 14px;
+}
+
+/* Portada principal */
+.portada {
+    background: linear-gradient(to right, #111111, #35495e);
+    padding: 100px 20px;
+}
+
+.portada h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.portada h3 {
+    color: #ffc107;
+}
+
+/* Contacto */
+.contacto {
+    background-color: #e2e2e2;
+    border-left: 5px solid #ffc107;
+}
+
+/* Encabezado del perfil */
+.encabezado-perfil {
+    background-color: #dce4ed;
+    padding: 70px 20px;
+    border-bottom: 5px solid #ffc107;
+}
+
+.encabezado-perfil h1 {
+    font-weight: bold;
+    color: #222;
+}
+
+/* Tarjetas */
+.card {
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Tablas */
+table {
+    background-color: rgb(240, 88, 88);
+}
+
+/* Referencias */
+.referencias-portada {
+    background: linear-gradient(to right, #252525, #59636e);
+    border-left: 7px solid #ffc107;
+}
+
+/* Pie de página */
+footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Clase para cambiar la apariencia */
+.resaltado {
+    background-color: #ffc107;
+    color: #222;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Imagen de la demostración */
+#imagenDOM {
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 576px) {
+
+    .portada h1 {
+        font-size: 35px;
+    }
+
+    .portada {
+        padding: 65px 15px;
+    }
+
+    .encabezado-perfil {
+        padding: 40px 15px;
+    }
+}

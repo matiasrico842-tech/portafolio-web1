@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elon Musk - Datos Personales</title>
+
+    <!-- Bootstrap -->
+    <link href="../../../../bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ELON MUSK</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+                    <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Presentación -->
+    <header class="portada text-center text-white">
+        <div class="container">
+            <h1>ELON MUSK</h1>
+            <h3>Empresario e innovador tecnológico</h3>
+            <a href="perfil.html" class="btn btn-warning mt-3">Conocer más</a>
+        </div>
+    </header>
+
+    <!-- Datos personales -->
+    <section class="container mt-5">
+        <div class="row align-items-center">
+
+            <div class="col-md-5 text-center">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk_Royal_Society_(crop2).jpg"
+                    class="img-fluid rounded shadow"
+                    alt="Fotografía de Elon Musk">
+            </div>
+
+            <div class="col-md-7">
+                <h2>Datos personales</h2>
+
+                <p>
+                    Elon Reeve Musk es un empresario conocido por sus
+                    proyectos tecnológicos y sus empresas relacionadas
+                    con los automóviles eléctricos y la exploración espacial.
+                </p>
+
+                <ul class="list-group">
+                    <li class="list-group-item"><b>Nombre:</b> Elon Reeve Musk</li>
+                    <li class="list-group-item"><b>Fecha de nacimiento:</b> 28 de junio de 1971</li>
+                    <li class="list-group-item"><b>Lugar de nacimiento:</b> Pretoria, Sudáfrica</li>
+                    <li class="list-group-item"><b>Profesión:</b> Empresario</li>
+                    <li class="list-group-item"><b>Nacionalidad:</b> Sudafricana, canadiense y estadounidense</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="container mt-5 mb-5">
+        <div class="contacto p-4 rounded">
+            <h2>Contacto y sitios oficiales</h2>
+            <p>Estos son algunos canales públicos relacionados con sus empresas:</p>
+
+            <a href="https://www.tesla.com/" class="btn btn-dark" target="_blank">Tesla</a>
+            <a href="https://www.spacex.com/" class="btn btn-primary" target="_blank">SpaceX</a>
+            <a href="https://x.com/elonmusk" class="btn btn-outline-dark" target="_blank">X</a>
+        </div>
+    </section>
+
+    <!-- Demostración del DOM -->
+<section class="container mt-5 mb-5">
+
+    <h2 id="tituloDOM">Práctica de JavaScript DOM</h2>
+
+    <!-- Cambiar contenido -->
+    <div class="mb-4">
+        <p id="textoDOM">
+            Elon Musk es un empresario tecnológico.
+        </p>
+        <button id="btnTexto" class="btn btn-primary">
+            Cambiar contenido
+        </button>
+    </div>
+
+    <!-- Modificar estilos -->
+    <div class="mb-4">
+        <button id="btnEstilo" class="btn btn-success">
+            Cambiar estilo
+        </button>
+    </div>
+
+    <!-- Agregar o quitar clases -->
+    <div class="mb-4">
+        <p id="parrafoClase">Este texto cambiará de apariencia.</p>
+        <button id="btnClase" class="btn btn-warning">
+            Agregar o quitar clase
+        </button>
+    </div>
+
+    <!-- Consultar y modificar atributos -->
+    <div class="mb-4">
+        <img id="imagenDOM"
+            src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=600&q=80"
+            alt="Automóvil"
+            width="250">
+
+        <p id="atributoTexto">Imagen de un automóvil.</p>
+
+        <button id="btnAtributo" class="btn btn-dark">
+            Modificar atributo
+        </button>
+    </div>
+
+    <!-- Eventos -->
+    <div class="mb-4">
+        <h3 id="tituloEvento">Eventos de JavaScript</h3>
+
+        <button id="btnEvento" class="btn btn-primary">
+            Presióname
+        </button>
+
+        <p id="resultadoEvento">Esperando un evento...</p>
+
+        <input type="text" id="campoTexto"
+            class="form-control mt-2"
+            placeholder="Escribe tu nombre">
+
+        <p id="resultadoTeclado"></p>
+    </div>
+
+    <!-- Crear, insertar y eliminar -->
+    <div class="mb-4">
+        <h3>Lista de proyectos</h3>
+
+        <ul id="listaProyectos" class="list-group mb-3">
+            <li class="list-group-item">SpaceX</li>
+            <li class="list-group-item">Tesla</li>
+        </ul>
+
+        <button id="btnAgregar" class="btn btn-success">
+            Agregar proyecto
+        </button>
+
+        <button id="btnEliminar" class="btn btn-danger">
+            Eliminar proyecto
+        </button>
+    </div>
+
+</section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Elon Musk - <span id="anio"></span></p>
+    </footer>
+
+    <!-- JavaScript de Bootstrap -->
+    <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript propio -->
+    <script src="script.js"></script>
+
+</body>
+</html>

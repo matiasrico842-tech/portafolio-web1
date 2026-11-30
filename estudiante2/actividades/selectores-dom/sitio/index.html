@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - 67 de Viajes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f9f9;
+        }
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        section {
+            background: white;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .destino {
+            padding: 10px;
+            margin: 5px 0;
+            background-color: #e0f7fa;
+            border-left: 4px solid #009688;
+        }
+        .destacado {
+            background-color: #ffe0b2;
+            border-left-color: #ff9800;
+        }
+        button {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            border-radius: 4px;
+            margin-top: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="titulo-principal"> 67 Travel</h1>
+        <p>Explora el mundo con nosotros</p>
+    </header>
+
+    <!-- Sección de Destinos -->
+    <section>
+        <h2>Destinos Populares</h2>
+        <div class="destino destacado">
+            <h3>Salar de Uyuni</h3>
+            <p>Disfruta de paisajes espejados únicos en el mundo.</p>
+        </div>
+        <div class="destino">
+            <h3>Cancún</h3>
+            <p>Playas de arena blanca y aguas turquesas.</p>
+        </div>
+        <div class="destino destacado">
+            <h3>París</h3>
+            <p>La ciudad del amor y la arquitectura histórica.</p>
+        </div>
+        <button onclick="resaltarOfertas()">Resaltar Ofertas Especiales</button>
+    </section>
+
+    <!-- Formulario de Reserva -->
+    <section>
+        <h2>Reserva tu Viaje</h2>
+        <form id="form-reserva">
+            <div>
+                <label>Preferencias de Viaje:</label><br>
+                <input type="checkbox" name="interes" value="Playa"> Playa
+                <input type="checkbox" name="interes" value="Montaña"> Montaña
+                <input type="checkbox" name="interes" value="Cultura"> Cultura
+            </div>
+            <button type="button" onclick="mostrarPreferencias()">Guardar Preferencias</button>
+        </form>
+    </section>
+
+    <!-- Sección de Información general -->
+    <section>
+        <h2>Información de Contacto</h2>
+        <p>Email: contacto@67travel.com</p>
+        <p>Teléfono: +591 70000000</p>
+        <button onclick="analizarEtiquetas()">Contar Secciones</button>
+    </section>
+
+    <!-- Archivo JS externo -->
+    <script src="script.js"></script>
+</body>
+</html>
