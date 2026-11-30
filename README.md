@@ -1,11 +1,13 @@
 # Portafolio web de trabajos realizados durante el semestre
 
-Proyecto final de la asignatura **Desarrollo Web I**, desarrollado en equipo recopilando las prácticas, ejercicios e investigaciones realizadas durante el semestre.
+Proyecto final de **Desarrollo Web I** que reúne las actividades realizadas durante el semestre: prácticas, ejercicios, proyectos e investigaciones. La portada grupal presenta a los integrantes y da acceso a sus portafolios individuales.
 
 ## Integrantes
 
 - **Estudiante 1:** Matias Felipe Rico Rojas
 - **Estudiante 2:** Farid Nawaf Suarez
+
+[Ver el sitio publicado en GitHub Pages](https://matiasrico842-tech.github.io/portafolio-web1/)
 
 ## Estructura del proyecto
 
@@ -17,8 +19,9 @@ Proyecto final de la asignatura **Desarrollo Web I**, desarrollado en equipo rec
 
 ## Enlaces
 
-- **Repositorio en GitHub:** `https://github.com/matiasrico842-tech/portafolio-web1`
-- **Sitio publicado en GitHub Pages:** `https://matiasrico842-tech.github.io/portafolio-web1/`
+- [Repositorio del proyecto en GitHub](https://github.com/matiasrico842-tech/portafolio-web1)
+- [Portafolio de Matias](https://matiasrico842-tech.github.io/portafolio-web1/estudiante1/index.html)
+- [Portafolio de Farid](https://matiasrico842-tech.github.io/portafolio-web1/estudiante2/index.html)
 
 ## Portafolio de Farid
 
