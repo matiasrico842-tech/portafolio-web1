@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alternativas</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Alternativas</h1>
+      <p class="text-light-emphasis mb-0">
+        Comparativa de sistemas de control de versiones (distribuidos y centralizados) y plataformas de alojamiento en la nube y autoalojadas.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación de qué son y cómo se clasifican -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué alternativas existen a Git y GitHub?</h2>
+        <p class="text-muted">
+          Aunque <strong>Git</strong> y <strong>GitHub</strong> son el estándar más extendido en el desarrollo web actual, existen otras herramientas para gestionar el historial de código y alojar repositorios. Estas alternativas se agrupan en <strong>sistemas de control de versiones</strong> (motores que registran cambios) y <strong>plataformas de alojamiento</strong> (servicios en la nube o autoalojados que añaden gestión de equipos, revisión de código e integración continua).
+        </p>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h3 class="h5 fw-bold">Sistemas distribuidos vs. centralizados</h3>
+            <ul class="mb-0">
+              <li><strong>Distribuidos (Git, Mercurial):</strong> cada desarrollador conserva una copia completa del repositorio y su historial en local, permitiendo trabajar sin conexión y fusionar ramas rápidamente.</li>
+              <li><strong>Centralizados (Apache Subversion / SVN, Perforce Helix Core):</strong> existe un único servidor central con el historial completo; los usuarios descargan solo los archivos de trabajo y dependen de conexión al servidor para confirmar cambios.</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h3 class="h5 fw-bold">Plataformas en la nube vs. autoalojadas</h3>
+            <ul class="mb-0">
+              <li><strong>En la nube (GitLab, Bitbucket, Azure Repos):</strong> infraestructura administrada por el proveedor, listas para usar en equipos remotos con <em>Pull/Merge Requests</em> y pipelines CI/CD integrados.</li>
+              <li><strong>Autoalojadas / Self-hosted (Gitea, Forgejo, GitLab Self-Managed):</strong> se instalan en servidores propios de la empresa o institución, otorgando control total sobre privacidad, almacenamiento y políticas internas.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabla comparativa de alternativas -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">Comparativa de principales alternativas</h2>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped align-middle mb-0">
+            <thead class="table-dark">
+              <tr>
+                <th>Herramienta / Plataforma</th>
+                <th>Tipo</th>
+                <th>Características clave</th>
+                <th>Ventajas</th>
+                <th>Desventajas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>GitLab</strong></td>
+                <td>Plataforma Git (Nube y Autoalojada)</td>
+                <td>Repositorios Git, <em>Merge Requests</em>, gestión de incidencias y CI/CD integrado en un mismo entorno.</td>
+                <td>Muy completo para DevOps y ofrece versión comunitaria autoalojable.</td>
+                <td>Interfaz más cargada y mayor consumo de recursos si se instala en servidor propio.</td>
+              </tr>
+              <tr>
+                <td><strong>Bitbucket</strong></td>
+                <td>Plataforma Git en la nube</td>
+                <td>Alojamiento Git orientado a equipos con integración nativa con Jira y Trello (ecosistema Atlassian).</td>
+                <td>Excelente trazabilidad entre tareas/tickets y ramas de código.</td>
+                <td>Comunidad abierta menor que GitHub y límites estrictos en planes gratuitos para equipos grandes.</td>
+              </tr>
+              <tr>
+                <td><strong>Gitea / Forgejo</strong></td>
+                <td>Plataforma Git autoalojada (ligera)</td>
+                <td>Servidor Git abierto, rápido y de bajo consumo escrito en Go con interfaz web y control de permisos.</td>
+                <td>Fácil de desplegar en servidores modestos o redes locales con privacidad total.</td>
+                <td>Requiere administración, respaldos y actualizaciones por cuenta propia.</td>
+              </tr>
+              <tr>
+                <td><strong>Apache Subversion (SVN)</strong></td>
+                <td>Control de versiones centralizado</td>
+                <td>Repositorio único central con números de revisión secuenciales y control granular por carpetas.</td>
+                <td>Modelo sencillo de entender y buen manejo de permisos sobre directorios específicos.</td>
+                <td>Dependencia constante del servidor central y creación/fusión de ramas más lenta que en Git.</td>
+              </tr>
+              <tr>
+                <td><strong>Mercurial (Hg)</strong></td>
+                <td>Control de versiones distribuido</td>
+                <td>Motor distribuido multiplataforma con comandos directos y flujo similar a Git.</td>
+                <td>Curva de aprendizaje amigable y sintaxis consistente.</td>
+                <td>Menor ecosistema de herramientas y plataformas modernas frente a Git.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

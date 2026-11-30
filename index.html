@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio web de trabajos realizados durante el semestre</title>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="index.html">
+        Portafolio web de trabajos realizados durante el semestre
+      </a>
+      <nav class="d-flex gap-3">
+        <a class="nav-link text-white p-0" href="#integrantes">Integrantes</a>
+        <a class="nav-link text-white p-0" href="estudiante1/index.html">Estudiante 1</a>
+        <a class="nav-link text-white p-0" href="estudiante2/index.html">Estudiante 2</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="p-4 p-md-5 mb-5 bg-white rounded shadow-sm border">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <span class="badge text-bg-primary mb-2">Desarrollo Web I</span>
+          <h1 class="display-6 fw-bold mb-3">Portafolio web de trabajos realizados durante el semestre</h1>
+          <p class="lead text-muted mb-3">
+            Sitio web de la asignatura <strong>Desarrollo Web I</strong> donde se recopilan, organizan y presentan las prácticas, investigaciones y proyectos realizados durante el semestre, desde fundamentos HTML, CSS y Bootstrap hasta JavaScript, APIs REST y control de versiones con Git y GitHub.
+          </p>
+          <p class="mb-0">
+            <strong>Integrantes:</strong> Matias Felipe Rico Rojas y Farid Nawaf Suarez
+          </p>
+        </div>
+        <div class="col-lg-4">
+          <div class="p-4 bg-light rounded border">
+            <h2 class="h6 fw-bold text-uppercase text-muted mb-2">Trabajo colaborativo</h2>
+            <p class="small mb-2">
+              Desarrollado en un único repositorio de GitHub con ramas y commits individuales, recursos locales y publicación en GitHub Pages.
+            </p>
+            <a href="#integrantes" class="btn btn-primary btn-sm">Ver portafolios individuales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="integrantes">
+      <h2 class="h4 fw-bold mb-4">Portafolios individuales</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="estudiante1/actividades/manipulacion-dom-perfil-profesional/img/foto-perfil.png" class="card-img-top" alt="Portafolio individual de Matias Felipe Rico Rojas" style="height: 220px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-dark align-self-start mb-2">Estudiante 1</span>
+              <h3 class="h5 fw-bold">Matias Felipe Rico Rojas</h3>
+              <p class="card-text text-muted">
+                Actividades, prácticas e investigaciones individuales desarrolladas durante el semestre en Desarrollo Web I.
+              </p>
+              <a href="estudiante1/index.html" class="btn btn-primary mt-auto align-self-start">Ver mis trabajos</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="estudiante2/actividades/actividad01-html/img/portada.png" class="card-img-top" alt="Portafolio individual del segundo integrante" style="height: 220px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Estudiante 2</span>
+              <h3 class="h5 fw-bold">Farid Nawaf Suarez</h3>
+              <p class="card-text text-muted">
+                Actividades, prácticas e investigaciones individuales desarrolladas durante el semestre en Desarrollo Web I.
+              </p>
+              <a href="estudiante2/index.html" class="btn btn-primary mt-auto align-self-start">Ver mis trabajos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <small>Desarrollo Web I &bull; Matias Felipe Rico Rojas y Farid Nawaf Suarez</small>
+      <a href="README.md" class="text-white small text-decoration-none">README.md</a>
+    </div>
+  </footer>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

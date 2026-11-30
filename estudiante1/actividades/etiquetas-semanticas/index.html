@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etiquetas semánticas</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Etiquetas semánticas</h1>
+      <p class="text-light-emphasis mb-0">
+        Uso de elementos semánticos de HTML5 para dar significado estructural al documento web.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué son las etiquetas semánticas y por qué reemplazan el exceso de <code>&lt;div&gt;</code>?</h2>
+        <p class="text-muted mb-0">
+          Una etiqueta semántica describe claramente el rol del contenido que encierra tanto para el navegador como para tecnologías de asistencia (lectores de pantalla) y motores de búsqueda. A diferencia de un <code>&lt;div&gt;</code> genérico, etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code> y <code>&lt;footer&gt;</code> comunican la arquitectura de la página de forma explícita.
+        </p>
+      </div>
+    </section>
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 fw-bold mb-3">Ejemplo de distribución semántica</h2>
+            <p class="small text-muted">
+              En este mismo documento se emplea <code>&lt;header&gt;</code> para la cabecera, <code>&lt;main&gt;</code> para el cuerpo principal, <code>&lt;article&gt;</code> para el contenido central y <code>&lt;aside&gt;</code> para el glosario lateral.
+            </p>
+            <img src="img/seccion1.png" alt="Diagrama o captura de estructura semántica HTML5" class="img-fluid rounded border" style="max-height: 240px;">
+          </div>
+        </article>
+      </div>
+
+      <aside class="col-lg-5">
+        <section class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 fw-bold mb-3">Función de cada etiqueta</h2>
+            <ul class="list-group list-group-flush small">
+              <li class="list-group-item"><strong><code>&lt;header&gt;</code>:</strong> encabezado introductorio o barra superior.</li>
+              <li class="list-group-item"><strong><code>&lt;nav&gt;</code>:</strong> bloque principal de enlaces de navegación.</li>
+              <li class="list-group-item"><strong><code>&lt;main&gt;</code>:</strong> contenido central y único del documento.</li>
+              <li class="list-group-item"><strong><code>&lt;section&gt;</code>:</strong> agrupación temática con encabezado propio.</li>
+              <li class="list-group-item"><strong><code>&lt;article&gt;</code>:</strong> pieza de contenido independiente y reutilizable.</li>
+              <li class="list-group-item"><strong><code>&lt;aside&gt;</code>:</strong> contenido complementario o barra lateral.</li>
+              <li class="list-group-item"><strong><code>&lt;footer&gt;</code>:</strong> pie de página con créditos o enlaces finales.</li>
+            </ul>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

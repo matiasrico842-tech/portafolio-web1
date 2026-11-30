@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repositorio en Github</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Repositorio en Github</h1>
+      <p class="text-light-emphasis mb-0">
+        Paso a paso para inicializar Git en un proyecto local, registrar 3 commits descriptivos y subirlo a un repositorio público en GitHub.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación del flujo -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿En qué consiste esta práctica?</h2>
+        <p class="text-muted mb-0">
+          Consiste en tomar un proyecto local (como el de manipulación del DOM), iniciar el seguimiento de versiones con Git, realizar <strong>tres commits con descripción</strong> que reflejen avances o ajustes del trabajo, crear un <strong>repositorio público</strong> en GitHub y enviar el historial local mediante <code>git push</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Comandos ejecutados -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h5 fw-bold mb-3">Comandos utilizados</h2>
+        <pre class="bg-dark text-white p-3 rounded mb-0"><code>git init
+git branch -M main
+
+git add .
+git commit -m "Commit 1: estructura inicial y base del proyecto"
+
+git add .
+git commit -m "Commit 2: selectores, eventos y manipulacion del DOM"
+
+git add .
+git commit -m "Commit 3: ajustes finales y verificacion de vistas"
+
+git remote add origin https://github.com/USUARIO/NOMBRE-DEL-REPOSITORIO.git
+git push -u origin main</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

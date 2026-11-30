@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistemas de control de versiones</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Sistemas de control de versiones</h1>
+      <p class="text-light-emphasis mb-0">
+        Qué es Git, para qué sirve, sus características, comandos básicos, trabajo en equipo y perfiles en GitLab y GitHub.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación completa de Git -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué es Git y por qué se utiliza?</h2>
+        <p class="text-muted">
+          <strong>Git</strong> es un sistema de control de versiones distribuido que guarda el historial de cambios de un proyecto a lo largo del tiempo. Permite saber qué se modificó, quién lo hizo y cuándo, volver a versiones anteriores si ocurre un error y desarrollar funciones en paralelo sin pisar el trabajo de otras personas.
+        </p>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h3 class="h5 fw-bold">Características principales</h3>
+            <ul class="mb-0">
+              <li><strong>Distribuido:</strong> cada desarrollador tiene una copia completa del historial del repositorio en su equipo.</li>
+              <li><strong>Ramas (<em>branches</em>):</strong> permiten aislar cambios o nuevas funciones antes de integrarlas a la rama principal.</li>
+              <li><strong>Historial trazable:</strong> cada <em>commit</em> registra una instantánea del proyecto con su mensaje descriptivo y autor.</li>
+              <li><strong>Trabajo local ágil:</strong> puedes confirmar cambios en local y sincronizarlos luego con un servidor remoto.</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h3 class="h5 fw-bold">Trabajo en equipo</h3>
+            <ul class="mb-0">
+              <li><strong>Sincronización:</strong> se descarga lo nuevo con <code>git pull</code> y se envían los avances propios con <code>git push</code>.</li>
+              <li><strong>Ramas por integrante o tarea:</strong> cada persona trabaja en su rama para evitar colisiones directas sobre los mismos archivos.</li>
+              <li><strong>Fusión y conflictos:</strong> al unir ramas (<code>git merge</code> o <em>Pull / Merge Requests</em>), si dos personas editaron las mismas líneas, Git pide resolver el conflicto antes de confirmar.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comandos básicos -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h5 fw-bold mb-3">Comandos básicos de Git</h2>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped align-middle mb-0">
+            <thead class="table-dark">
+              <tr>
+                <th>Comando</th>
+                <th>Qué hace y cuándo se usa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>git init</code></td>
+                <td>Inicializa un nuevo repositorio Git en la carpeta actual.</td>
+              </tr>
+              <tr>
+                <td><code>git clone &lt;url&gt;</code></td>
+                <td>Descarga una copia local de un repositorio remoto existente.</td>
+              </tr>
+              <tr>
+                <td><code>git status</code></td>
+                <td>Muestra qué archivos están modificados, sin seguimiento o listos para <em>commit</em>.</td>
+              </tr>
+              <tr>
+                <td><code>git add .</code></td>
+                <td>Pasa los cambios al área de preparación (<em>staging area</em>) antes de confirmarlos.</td>
+              </tr>
+              <tr>
+                <td><code>git commit -m "mensaje"</code></td>
+                <td>Guarda una nueva versión en el historial local con una descripción clara.</td>
+              </tr>
+              <tr>
+                <td><code>git checkout -b &lt;rama&gt;</code></td>
+                <td>Crea una nueva rama y cambia a ella para trabajar de forma aislada.</td>
+              </tr>
+              <tr>
+                <td><code>git pull</code> / <code>git push</code></td>
+                <td>Trae cambios desde el repositorio remoto (<code>pull</code>) o sube los <em>commits</em> locales (<code>push</code>).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consumo de APIs REST</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Consumo de APIs REST</h1>
+      <p class="text-light-emphasis mb-0">
+        Arquitectura REST, ciclo petición/respuesta HTTP, formato JSON y consumo asíncrono con <code>fetch</code>, <code>async</code> y <code>await</code>.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación de qué es una API REST y cómo se consume -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué es una API REST y cómo se consume desde JavaScript?</h2>
+        <p class="text-muted">
+          Una <strong>API REST</strong> expone recursos (como usuarios, publicaciones o productos) mediante URLs llamadas <em>endpoints</em> utilizando los métodos estándar de HTTP y devolviendo datos habitualmente en formato <strong>JSON</strong> (<em>JavaScript Object Notation</em>). Desde el frontend, JavaScript envía peticiones asíncronas con <code>fetch()</code> sin bloquear la interfaz.
+        </p>
+        <h3 class="h5 fw-bold mb-2">Conceptos clave que se utilizan</h3>
+        <ul class="mb-0">
+          <li><strong>Métodos HTTP:</strong> <code>GET</code> (consultar/leer datos), <code>POST</code> (crear un recurso), <code>PUT</code>/<code>PATCH</code> (actualizar) y <code>DELETE</code> (eliminar).</li>
+          <li><strong>Códigos de estado HTTP:</strong> <code>200</code> (OK), <code>201</code> (Creado), <code>400</code> (Solicitud incorrecta), <code>404</code> (No encontrado) y <code>500</code> (Error del servidor).</li>
+          <li><strong><code>fetch()</code> + <code>async</code>/<code>await</code> + <code>try...catch</code>:</strong> realizan la petición HTTP, convierten la respuesta con <code>response.json()</code> y manejan errores de red o respuesta de forma ordenada.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Ejemplo práctico con JSON y simulación/consulta -->
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">Ejemplo de respuesta JSON y consumo con <code>fetch</code></h2>
+        <pre class="bg-dark text-white p-3 rounded small mb-3"><code>async function obtenerDatos(url) {
+  try {
+    const respuesta = await fetch(url);
+    if (!respuesta.ok) {
+      throw new Error(`Error HTTP: ${respuesta.status}`);
+    }
+    const datos = await respuesta.json();
+    return datos;
+  } catch (error) {
+    console.error("Fallo al consumir la API:", error);
+  }
+}</code></pre>
+
+        <button type="button" id="btn-simular-api" class="btn btn-primary btn-sm">Probar ejemplo de respuesta JSON</button>
+        <div id="salida-api" class="mt-3 p-3 bg-light border rounded small">
+          Haz clic en el botón para inspeccionar un ejemplo de estructura JSON devuelta por un endpoint REST.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const btnApi = document.getElementById("btn-simular-api");
+    const salidaApi = document.getElementById("salida-api");
+
+    btnApi.addEventListener("click", async () => {
+      const ejemploJson = {
+        estadoHTTP: 200,
+        recurso: "practicas",
+        total: 2,
+        elementos: [
+          { id: 1, tema: "Selectores del DOM en JavaScript", completado: true },
+          { id: 2, tema: "Consumo de APIs REST", completado: true }
+        ]
+      };
+      const textoFormateado = await Promise.resolve(JSON.stringify(ejemploJson, null, 2));
+      salidaApi.innerHTML = `<pre class="mb-0"><code>${textoFormateado}</code></pre>`;
+    });
+  </script>
+</body>
+</html>

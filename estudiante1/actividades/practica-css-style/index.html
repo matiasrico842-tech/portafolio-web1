@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica CSS y style</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+  <style>
+    .caja-interna {
+      border-left: 5px solid #0d6efd;
+      background-color: #eef5ff;
+      padding: 1rem 1.25rem;
+      border-radius: 0.5rem;
+    }
+    .etiqueta-destacada {
+      color: #0a58ca;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Práctica CSS y style</h1>
+      <p class="text-light-emphasis mb-0">
+        Explicación y comparación entre estilos internos mediante la etiqueta <code>&lt;style&gt;</code> y estilos en línea con el atributo <code>style</code>.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Cómo se aplican estilos CSS dentro del mismo archivo HTML?</h2>
+        <ul class="mb-0">
+          <li><strong>Hoja de estilo interna (<code>&lt;style&gt;</code> en el <code>&lt;head&gt;</code>):</strong> permite definir selectores (clases, etiquetas o IDs) que se reutilizan en varios elementos de esa misma página sin repetir código.</li>
+          <li><strong>Estilo en línea (atributo <code>style="..."</code>):</strong> aplica propiedades CSS directamente sobre una única etiqueta HTML; tiene alta prioridad, pero dificulta el mantenimiento si se usa en exceso.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h5 fw-bold mb-3">1. Ejemplo usando regla interna en <code>&lt;style&gt;</code></h2>
+        <div class="caja-interna">
+          <p class="mb-0">
+            Este contenedor usa la clase <span class="etiqueta-destacada">.caja-interna</span> definida dentro de <code>&lt;style&gt;</code> para aplicar borde izquierdo, relleno y color de fondo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h5 fw-bold mb-3">2. Ejemplo usando atributo en línea <code>style="..."</code></h2>
+        <p style="color: #146c43; font-weight: 600; background-color: #d1e7dd; padding: 0.85rem 1rem; border-radius: 0.5rem;" class="mb-0">
+          Este párrafo recibe <code>color</code>, <code>font-weight</code>, <code>background-color</code> y <code>padding</code> directamente en su atributo <code>style</code>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

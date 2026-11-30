@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica de formularios</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Práctica de formularios</h1>
+      <p class="text-light-emphasis mb-0">
+        Explicación y uso de formularios HTML para recolectar, organizar y validar datos ingresados por el usuario.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación teórica y de etiquetas -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué es un formulario HTML y para qué se usa?</h2>
+        <p class="text-muted">
+          Un formulario HTML permite que los usuarios envíen información desde una página web (como registros, consultas, pedidos o mensajes) hacia un servidor o un script que procesa los datos. Se delimita mediante la etiqueta <code>&lt;form&gt;</code> y agrupa distintos controles interactivos.
+        </p>
+        <h3 class="h5 fw-bold mb-2">Etiquetas y atributos principales que se utilizan</h3>
+        <ul class="mb-0">
+          <li><strong><code>&lt;form&gt;</code>:</strong> contenedor principal del formulario; define cómo y dónde se envían los datos.</li>
+          <li><strong><code>&lt;label&gt;</code>:</strong> asocia una etiqueta descriptiva a un campo mediante el atributo <code>for</code>, mejorando la accesibilidad y permitiendo enfocar el campo al hacer clic en el texto.</li>
+          <li><strong><code>&lt;input&gt;</code>:</strong> campo de entrada adaptable según su atributo <code>type</code> (<code>text</code> para texto, <code>email</code> para correo con validación básica, <code>checkbox</code> para casillas de verificación, etc.).</li>
+          <li><strong><code>&lt;select&gt;</code> y <code>&lt;option&gt;</code>:</strong> crean una lista desplegable con opciones predefinidas para elegir.</li>
+          <li><strong><code>&lt;textarea&gt;</code>:</strong> área de texto multilínea pensada para comentarios o mensajes más extensos.</li>
+          <li><strong><code>&lt;button type="submit"&gt;</code>:</strong> envía el formulario una vez que los campos obligatorios (<code>required</code>) cumplen el formato esperado.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Ejemplo práctico interactivo -->
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-2">Ejemplo práctico de formulario</h2>
+        <p class="text-muted small mb-4">
+          En este ejemplo se combinan campos de texto, correo con validación nativa del navegador, lista desplegable, área de texto y casilla obligatoria.
+        </p>
+        <form onsubmit="event.preventDefault(); document.getElementById('aviso-envio').classList.remove('d-none');">
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre completo</label>
+            <input type="text" id="nombre" class="form-control" placeholder="Escribe tu nombre" required>
+          </div>
+          <div class="mb-3">
+            <label for="correo" class="form-label">Correo electrónico</label>
+            <input type="email" id="correo" class="form-control" placeholder="ejemplo@correo.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="area" class="form-label">Área de interés</label>
+            <select id="area" class="form-select">
+              <option value="frontend">Frontend</option>
+              <option value="backend">Backend</option>
+              <option value="fullstack">Full Stack</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="mensaje" class="form-label">Comentarios</label>
+            <textarea id="mensaje" rows="3" class="form-control" placeholder="Escribe un mensaje..."></textarea>
+          </div>
+          <div class="form-check mb-3">
+            <input type="checkbox" id="acepto" class="form-check-input" required>
+            <label for="acepto" class="form-check-label">Confirmo que los datos ingresados son correctos</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar formulario</button>
+        </form>
+        <div id="aviso-envio" class="alert alert-success mt-3 mb-0 d-none">
+          Formulario validado y enviado correctamente en la vista previa local.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

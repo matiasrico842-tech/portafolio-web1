@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selectores del DOM en JavaScript</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Selectores del DOM en JavaScript</h1>
+      <p class="text-light-emphasis mb-0">
+        Cómo localizar y referenciar elementos del árbol HTML desde JavaScript para inspeccionarlos o modificarlos.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación de qué es el DOM y qué selectores se usan -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué es el DOM y para qué sirven los selectores?</h2>
+        <p class="text-muted">
+          El <strong>DOM (Document Object Model)</strong> es la representación en forma de árbol de objetos que el navegador construye a partir del documento HTML. Los <strong>selectores del DOM</strong> permiten que JavaScript encuentre uno o varios nodos específicos de ese árbol para leer su contenido, cambiar estilos, agregar clases o escuchar eventos.
+        </p>
+        <h3 class="h5 fw-bold mb-2">Selectores principales en JavaScript</h3>
+        <ul class="mb-0">
+          <li><strong><code>document.getElementById("id")</code>:</strong> selecciona el único elemento que coincide con ese <code>id</code>.</li>
+          <li><strong><code>document.querySelector("selectorCSS")</code>:</strong> devuelve el primer elemento que coincide con cualquier selector CSS (clase, etiqueta, atributo, descendiente).</li>
+          <li><strong><code>document.querySelectorAll("selectorCSS")</code>:</strong> devuelve una <code>NodeList</code> con todos los elementos que coinciden con el selector CSS.</li>
+          <li><strong><code>document.getElementsByClassName("clase")</code> y <code>getElementsByTagName("etiqueta")</code>:</strong> devuelven colecciones vivas (<code>HTMLCollection</code>) según clase o nombre de etiqueta.</li>
+          <li><strong><code>document.getElementsByName("nombre")</code>:</strong> selecciona elementos que comparten un atributo <code>name</code> (frecuente en formularios).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Ejemplo práctico interactivo -->
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">Prueba interactiva de selectores</h2>
+        <p id="texto-id" class="p-2 bg-light border rounded">Elemento seleccionado por <code>#texto-id</code>.</p>
+        <p class="item-clase p-2 bg-light border rounded">Elemento con clase <code>.item-clase</code> (1)</p>
+        <p class="item-clase p-2 bg-light border rounded">Elemento con clase <code>.item-clase</code> (2)</p>
+
+        <div class="d-flex flex-wrap gap-2 mt-3">
+          <button type="button" id="btn-probar-selectores" class="btn btn-primary">Resaltar con selectores</button>
+          <button type="button" id="btn-limpiar-selectores" class="btn btn-outline-secondary">Restaurar</button>
+        </div>
+        <p id="resultado-selector" class="small text-muted mt-3 mb-0"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const btnProbar = document.getElementById("btn-probar-selectores");
+    const btnLimpiar = document.getElementById("btn-limpiar-selectores");
+    const elId = document.querySelector("#texto-id");
+    const elsClase = document.querySelectorAll(".item-clase");
+    const salida = document.getElementById("resultado-selector");
+
+    btnProbar.addEventListener("click", () => {
+      elId.classList.add("border-primary", "bg-primary-subtle");
+      elsClase.forEach((item) => item.classList.add("border-success", "bg-success-subtle"));
+      salida.textContent = `Seleccionados: 1 elemento por ID y ${elsClase.length} elementos con clase .item-clase.`;
+    });
+
+    btnLimpiar.addEventListener("click", () => {
+      elId.classList.remove("border-primary", "bg-primary-subtle");
+      elsClase.forEach((item) => item.classList.remove("border-success", "bg-success-subtle"));
+      salida.textContent = "Estilos restaurados.";
+    });
+  </script>
+</body>
+</html>

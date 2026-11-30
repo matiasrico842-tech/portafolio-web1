@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tipos de Servidores</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Tipos de Servidores</h1>
+      <p class="text-light-emphasis mb-0">
+        Concepto de servidor, funcionamiento en red y clasificación según el servicio que prestan.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué es un servidor y cómo funciona?</h2>
+        <p class="text-muted mb-0">
+          Un <strong>servidor</strong> es un equipo físico o virtual configurado con software especializado para escuchar peticiones de otros programas llamados <em>clientes</em> a través de una red (local o Internet) y devolver una respuesta o recurso solicitado. Dependiendo de la tarea que cumplen, se dividen en distintos tipos especializados.
+        </p>
+      </div>
+    </section>
+
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">Principales tipos de servidores</h2>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped align-middle mb-0">
+            <thead class="table-dark">
+              <tr>
+                <th>Tipo de servidor</th>
+                <th>Qué hace y para qué se usa</th>
+                <th>Software / Ejemplos</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Servidor Web</strong></td>
+                <td>Almacena archivos HTML, CSS, JavaScript e imágenes y los entrega al navegador mediante los protocolos HTTP y HTTPS.</td>
+                <td>Apache HTTP Server, Nginx, Microsoft IIS</td>
+              </tr>
+              <tr>
+                <td><strong>Servidor de Aplicaciones</strong></td>
+                <td>Ejecuta la lógica del programa en el backend, procesa formularios, sesiones y conecta con bases de datos antes de responder.</td>
+                <td>Node.js, Apache Tomcat, Gunicorn</td>
+              </tr>
+              <tr>
+                <td><strong>Servidor de Base de Datos</strong></td>
+                <td>Gestiona el almacenamiento, consulta, actualización y seguridad de grandes volúmenes de información estructurada.</td>
+                <td>MySQL, Microsoft SQL Server, PostgreSQL</td>
+              </tr>
+              <tr>
+                <td><strong>Servidor DNS</strong></td>
+                <td>Traduce nombres de dominio legibles (como <code>ejemplo.com</code>) en direcciones IP numéricas para ubicar el servidor destino.</td>
+                <td>BIND, Cloudflare DNS, Windows DNS</td>
+              </tr>
+              <tr>
+                <td><strong>Servidor de Archivos y Correo</strong></td>
+                <td>Centraliza documentos compartidos en red (FTP/SMB) o gestiona el envío y recepción de correos electrónicos (SMTP/IMAP).</td>
+                <td>FileZilla Server, Samba, Postfix</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manipulación del DOM y perfil profesional</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Manipulación del DOM y perfil profesional</h1>
+      <p class="text-light-emphasis mb-0">
+        Modificación dinámica de texto, estilos, clases, atributos, eventos y nodos del DOM aplicada a un sitio de perfil profesional.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación de qué es manipular el DOM y qué recursos se usan -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué es la manipulación del DOM y para qué sirve?</h2>
+        <p class="text-muted">
+          Manipular el DOM significa alterar la estructura, el contenido o la apariencia de una página en tiempo real desde JavaScript en respuesta a acciones del usuario (como clics, escritura o envío de formularios), sin necesidad de recargar todo el documento.
+        </p>
+        <h3 class="h5 fw-bold mb-2">Operaciones y propiedades principales</h3>
+        <ul class="mb-0">
+          <li><strong>Texto y contenido:</strong> <code>textContent</code> y <code>innerHTML</code> para actualizar títulos, descripciones o bloques de información.</li>
+          <li><strong>Clases y estilos:</strong> <code>classList.add()</code>, <code>classList.remove()</code>, <code>classList.toggle()</code> y <code>style</code> para cambiar apariencia o estados visuales.</li>
+          <li><strong>Atributos:</strong> <code>getAttribute()</code> y <code>setAttribute()</code> para leer o modificar atributos como <code>src</code>, <code>alt</code> o <code>href</code>.</li>
+          <li><strong>Eventos y nodos:</strong> <code>addEventListener()</code> para reaccionar a interacciones, y <code>createElement()</code> / <code>appendChild()</code> para añadir nuevos elementos al DOM.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Ejemplo práctico de perfil profesional con manipulación del DOM -->
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4 text-center">
+            <img id="foto-perfil-dom" src="img/foto-perfil.png" alt="Foto de perfil profesional" class="img-fluid rounded border mb-2" style="max-height: 220px; object-fit: cover;">
+            <p class="small text-muted mb-0"><code>img/foto-perfil.png</code></p>
+          </div>
+          <div class="col-md-8">
+            <span id="badge-rol-dom" class="badge text-bg-primary mb-2">Estudiante de Ingeniería / Desarrollo Web</span>
+            <h2 id="nombre-perfil-dom" class="h4 fw-bold">Matias Felipe Rico Rojas</h2>
+            <p id="bio-perfil-dom" class="text-muted">
+              Desarrollo de aplicaciones web, algoritmos en C++, bases de datos y proyectos con microcontroladores y redes.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2 mb-3">
+              <button type="button" id="btn-cambiar-rol" class="btn btn-primary btn-sm">Cambiar enfoque de perfil</button>
+              <button type="button" id="btn-agregar-habilidad" class="btn btn-outline-success btn-sm">Agregar habilidad al DOM</button>
+            </div>
+
+            <div id="lista-habilidades-dom" class="d-flex flex-wrap gap-2">
+              <span class="badge text-bg-secondary">HTML5</span>
+              <span class="badge text-bg-secondary">CSS3 / Bootstrap</span>
+              <span class="badge text-bg-secondary">JavaScript DOM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const btnRol = document.getElementById("btn-cambiar-rol");
+    const btnHab = document.getElementById("btn-agregar-habilidad");
+    const badgeRol = document.getElementById("badge-rol-dom");
+    const bioPerfil = document.getElementById("bio-perfil-dom");
+    const listaHab = document.getElementById("lista-habilidades-dom");
+
+    let alternado = false;
+    btnRol.addEventListener("click", () => {
+      alternado = !alternado;
+      if (alternado) {
+        badgeRol.textContent = "Frontend & Sistemas Embebidos";
+        badgeRol.className = "badge text-bg-success mb-2";
+        bioPerfil.textContent = "Enfocado en interfaces web responsivas con Bootstrap y JavaScript, junto con programación de microcontroladores y control de versiones con Git.";
+      } else {
+        badgeRol.textContent = "Estudiante de Ingeniería / Desarrollo Web";
+        badgeRol.className = "badge text-bg-primary mb-2";
+        bioPerfil.textContent = "Desarrollo de aplicaciones web, algoritmos en C++, bases de datos y proyectos con microcontroladores y redes.";
+      }
+    });
+
+    const habilidadesExtra = ["Git & GitHub", "APIs REST / JSON", "SQL / Bases de datos", "C++"];
+    let idxHab = 0;
+    btnHab.addEventListener("click", () => {
+      const nueva = document.createElement("span");
+      nueva.className = "badge text-bg-dark";
+      nueva.textContent = habilidadesExtra[idxHab % habilidadesExtra.length];
+      listaHab.appendChild(nueva);
+      idxHab++;
+    });
+  </script>
+</body>
+</html>

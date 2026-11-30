@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sitio web de servicios colaborativo</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Sitio web de servicios colaborativo</h1>
+      <p class="text-light-emphasis mb-0">
+        Desarrollo colaborativo en pareja sobre un servicio de autolavado mediante ramas y commits en GitHub.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación de la dinámica colaborativa -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿En qué consiste esta práctica colaborativa?</h2>
+        <p class="text-muted">
+          Esta actividad se realizó en equipo de <strong>2 estudiantes</strong> trabajando sobre un único proyecto web enfocado en un servicio fuera del área tecnológica: un <strong>autolavado</strong>. El objetivo fue aplicar el flujo colaborativo de Git y GitHub mediante ramas independientes, integración de cambios y registro ordenado de <em>commits</em>.
+        </p>
+        <h3 class="h5 fw-bold mb-2">Flujo de trabajo aplicado en Git y GitHub</h3>
+        <ul class="mb-3">
+          <li><strong>Repositorio compartido:</strong> se creó un único repositorio en GitHub donde ambos integrantes colaboraron sobre la estructura del sitio del autolavado.</li>
+          <li><strong>Trabajo por ramas:</strong> cada integrante trabajó en su propia rama para desarrollar sus secciones y funcionalidades sin sobrescribir los cambios del compañero.</li>
+          <li><strong>Integración:</strong> una vez verificados los cambios en cada rama, se integraron a la rama principal (<code>main</code>) manteniendo el historial de aportaciones de ambos.</li>
+        </ul>
+        <pre class="bg-dark text-white p-3 rounded mb-0"><code>git checkout main
+git pull origin main
+git checkout -b rama-integrante
+git add .
+git commit -m "Agrega seccion y estilos del servicio de autolavado"
+git push -u origin rama-integrante</code></pre>
+      </div>
+    </section>
+
+    <!-- Descripción del servicio desarrollado (Autolavado) -->
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-7">
+            <span class="badge text-bg-primary mb-2">Trabajo en equipo · 2 integrantes</span>
+            <h2 class="h4 fw-bold mb-2">Servicio de Autolavado</h2>
+            <p class="text-muted">
+              Sitio web informativo y de presentación para un servicio de lavado y limpieza automotriz, organizado en secciones claras para mostrar sus paquetes de limpieza, atención al cliente e información general del negocio.
+            </p>
+            <ul class="mb-0">
+              <li><strong>Integrante 1:</strong> estructura base del sitio, navegación, presentación principal y secciones informativas del autolavado.</li>
+              <li><strong>Integrante 2:</strong> catálogo de paquetes de lavado, detalles del servicio, estilos complementarios e interactividad.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

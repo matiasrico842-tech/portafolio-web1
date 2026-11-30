@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archivos externos para reglas CSS</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Archivos externos para reglas CSS</h1>
+      <p class="text-light-emphasis mb-0">
+        Separación de estructura (HTML) y presentación (CSS) mediante hojas de estilo externas vinculadas con <code>&lt;link&gt;</code>.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Por qué usar archivos CSS externos?</h2>
+        <p class="text-muted">
+          Guardar las reglas CSS en un archivo independiente (por ejemplo, <code>css/estilos.css</code>) y enlazarlo mediante <code>&lt;link rel="stylesheet" href="css/estilos.css"&gt;</code> es la práctica recomendada en proyectos reales.
+        </p>
+        <ul class="mb-0">
+          <li><strong>Reutilización:</strong> múltiples páginas HTML pueden compartir exactamente el mismo diseño con una sola hoja CSS.</li>
+          <li><strong>Mantenimiento ordenado:</strong> cambiar un color, fuente o margen en el archivo <code>.css</code> actualiza todo el sitio de una vez.</li>
+          <li><strong>Código más limpio:</strong> el archivo HTML se enfoca únicamente en el contenido y su semántica.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card shadow-sm tarjeta-externa">
+      <div class="card-body">
+        <h2 class="h5 fw-bold titulo-externo">Demostración de vinculación externa</h2>
+        <p class="text-muted mb-2">
+          Esta página enlaza tanto la hoja de Bootstrap en local como <code>css/estilos.css</code> para personalizar bordes, colores y espaciados.
+        </p>
+        <pre class="bg-dark text-white p-3 rounded mb-0"><code>&lt;link rel="stylesheet" href="css/estilos.css"&gt;</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introducción a bootstrap</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Introducción a bootstrap</h1>
+      <p class="text-light-emphasis mb-0">
+        Fundamentos de Bootstrap en local: sistema de grillas de 12 columnas, utilidades y componentes listos para usar.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Explicación de qué es y qué se usa -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Qué es Bootstrap y para qué sirve?</h2>
+        <p class="text-muted">
+          Bootstrap es un framework frontend (HTML, CSS y JavaScript) orientado al diseño <em>mobile-first</em> y responsivo. Permite construir interfaces ordenadas y adaptables sin escribir todo el sistema de columnas o componentes desde cero, utilizando los archivos compilados de forma local (<code>bootstrap.min.css</code> y <code>bootstrap.bundle.min.js</code>).
+        </p>
+        <h3 class="h5 fw-bold mb-2">Conceptos y clases principales utilizadas</h3>
+        <ul class="mb-0">
+          <li><strong>Contenedores (<code>.container</code>):</strong> centran el contenido y aplican márgenes horizontales adaptables según el ancho de pantalla.</li>
+          <li><strong>Sistema de grilla (<code>.row</code> y <code>.col-*</code>):</strong> divide el ancho disponible en 12 columnas flexibles que se reacomodan automáticamente en móviles, tabletas y escritorio.</li>
+          <li><strong>Utilidades de espaciado y color:</strong> clases como <code>p-4</code>, <code>mb-4</code>, <code>bg-white</code>, <code>text-muted</code> o <code>shadow-sm</code> agilizan márgenes, rellenos, fondos y bordes.</li>
+          <li><strong>Componentes (<code>.card</code>, <code>.btn</code>, <code>.table</code>):</strong> bloques visuales listos para tarjetas, botones, tablas y elementos interactivos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Ejemplo práctico con grilla y componentes -->
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">Ejemplo práctico de grilla y tarjeta</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-md-5">
+            <img src="img/aura-laura.png" alt="Ejemplo visual en práctica de introducción a Bootstrap" class="img-fluid rounded border">
+          </div>
+          <div class="col-md-7">
+            <span class="badge text-bg-primary mb-2">Grilla 12 columnas</span>
+            <h3 class="h5 fw-bold">Distribución adaptable (<code>col-md-5</code> + <code>col-md-7</code>)</h3>
+            <p class="text-muted">
+              En pantallas medianas o mayores (<code>md</code>), estos dos bloques comparten la fila; en pantallas pequeñas se apilan uno debajo del otro automáticamente.
+            </p>
+            <button type="button" class="btn btn-primary" onclick="document.getElementById('demo-bs').classList.toggle('d-none')">
+              Alternar nota de ejemplo
+            </button>
+            <div id="demo-bs" class="alert alert-info mt-3 mb-0 d-none">
+              Este mensaje usa la clase <code>.alert</code> y <code>.alert-info</code> de Bootstrap.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

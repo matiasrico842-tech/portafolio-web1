@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica de listas, imágenes y enlaces</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body id="inicio-pagina" class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Práctica de listas, imágenes y enlaces</h1>
+      <p class="text-light-emphasis mb-0">
+        Explicación y aplicación de etiquetas HTML para estructurar listas, insertar imágenes y crear navegación con enlaces.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">Etiquetas utilizadas en esta práctica</h2>
+        <ul class="mb-0">
+          <li><strong><code>&lt;ul&gt;</code> y <code>&lt;li&gt;</code>:</strong> definen una lista desordenada (con viñetas) donde el orden de los elementos no altera el significado.</li>
+          <li><strong><code>&lt;ol&gt;</code> y <code>&lt;li&gt;</code>:</strong> definen una lista ordenada (numerada) ideal para pasos secuenciales o rankings.</li>
+          <li><strong><code>&lt;img src="..." alt="..."&gt;</code>:</strong> inserta una imagen; <code>src</code> indica la ruta local del archivo y <code>alt</code> brinda texto alternativo para accesibilidad.</li>
+          <li><strong><code>&lt;a href="..."&gt;</code>:</strong> crea un hipervínculo hacia otra sección de la misma página (ancla <code>#id</code>), otra página local o un sitio externo.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="row g-4 mb-4">
+      <div class="col-md-6">
+        <section class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-3">Ejemplo de lista desordenada (<code>&lt;ul&gt;</code>)</h3>
+            <ul class="mb-0">
+              <li>Organización jerárquica del contenido</li>
+              <li>Uso de rutas relativas para imágenes locales</li>
+              <li>Navegación clara mediante hipervínculos</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="col-md-6">
+        <section class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h3 class="h5 fw-bold mb-3">Ejemplo de lista ordenada (<code>&lt;ol&gt;</code>)</h3>
+            <ol class="mb-0">
+              <li>Crear la estructura base HTML5 del documento</li>
+              <li>Guardar las imágenes dentro de la carpeta <code>img/</code></li>
+              <li>Enlazar secciones internas y recursos externos</li>
+            </ol>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

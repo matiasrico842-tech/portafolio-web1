@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lenguajes de Programación en el Frontend y Backend</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Lenguajes de Programación en el Frontend y Backend</h1>
+      <p class="text-light-emphasis mb-0">
+        Arquitectura cliente-servidor, funciones de cada capa y tecnologías principales del desarrollo web.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿Cómo se divide una aplicación web?</h2>
+        <p class="text-muted">
+          El desarrollo web moderno separa las responsabilidades en dos capas principales que se comunican mediante peticiones y respuestas HTTP/HTTPS: el <strong>Frontend</strong> (todo lo que el usuario ve e interactúa en su navegador) y el <strong>Backend</strong> (la lógica interna, seguridad y acceso a datos que ocurre en el servidor).
+        </p>
+      </div>
+    </section>
+
+    <div class="row g-4 mb-4">
+      <div class="col-md-6">
+        <section class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h4 fw-bold text-primary">Frontend (Lado del cliente)</h2>
+            <p class="text-muted">
+              Se ejecuta directamente en el navegador web del dispositivo del usuario. Su objetivo es presentar la información de forma clara, accesible y adaptable a distintas pantallas.
+            </p>
+            <h3 class="h6 fw-bold">Tecnologías fundamentales que se utilizan:</h3>
+            <ul class="mb-0">
+              <li><strong>HTML5:</strong> define la estructura, jerarquía y semántica del contenido (encabezados, párrafos, formularios, tablas).</li>
+              <li><strong>CSS3:</strong> controla la apariencia visual, colores, tipografías, distribución en grillas y diseño responsivo.</li>
+              <li><strong>JavaScript:</strong> añade interactividad, validación en tiempo real, eventos del usuario y actualización dinámica del DOM.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-md-6">
+        <section class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h4 fw-bold text-success">Backend (Lado del servidor)</h2>
+            <p class="text-muted">
+              Se ejecuta en un servidor remoto. Procesa solicitudes, aplica reglas de negocio, autentica usuarios y consulta o guarda registros en bases de datos.
+            </p>
+            <h3 class="h6 fw-bold">Tecnologías fundamentales que se utilizan:</h3>
+            <ul class="mb-0">
+              <li><strong>Lenguajes de servidor:</strong> JavaScript (Node.js), Python, PHP, C# (.NET), Java y Go.</li>
+              <li><strong>Bases de datos:</strong> relacionales como MySQL, SQL Server o PostgreSQL, y no relacionales como MongoDB.</li>
+              <li><strong>APIs e intercambio:</strong> servicios REST que reciben y devuelven datos estructurados en formato JSON.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h5 fw-bold mb-3">Tabla comparativa Frontend vs. Backend</h2>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped align-middle mb-0">
+            <thead class="table-dark">
+              <tr>
+                <th>Criterio</th>
+                <th>Frontend</th>
+                <th>Backend</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Entorno de ejecución</td>
+                <td>Navegador web del cliente (Chrome, Brave, Firefox, Edge)</td>
+                <td>Servidor web / nube / contenedor</td>
+              </tr>
+              <tr>
+                <td>Responsabilidad principal</td>
+                <td>Interfaz gráfica, experiencia de usuario y consumo de servicios</td>
+                <td>Procesamiento de datos, seguridad, sesiones y persistencia</td>
+              </tr>
+              <tr>
+                <td>Lenguajes base</td>
+                <td>HTML, CSS, JavaScript</td>
+                <td>Node.js, Python, PHP, Java, C#, SQL</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

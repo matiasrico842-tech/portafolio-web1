@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica de auditoría HTML</title>
+  <link rel="stylesheet" href="../../../../bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <header class="bg-dark text-white py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Práctica de auditoría HTML</h1>
+      <p class="text-light-emphasis mb-0">
+        Metodología de inspección del código fuente de una página web y clasificación de sus etiquetas HTML.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h4 fw-bold mb-3">¿En qué consiste una auditoría HTML?</h2>
+        <p class="text-muted mb-0">
+          Consiste en utilizar las herramientas de desarrollador del navegador (<strong>DevTools / Inspeccionar elemento</strong>) para analizar cómo está construido un sitio web real: qué etiquetas estructurales emplea, cómo organiza sus enlaces, imágenes, formularios y si cumple con buenas prácticas de semántica y accesibilidad.
+        </p>
+      </div>
+    </section>
+
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h5 fw-bold mb-3">Etiquetas identificadas y su función</h2>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped align-middle mb-0">
+            <thead class="table-dark">
+              <tr>
+                <th>Etiqueta</th>
+                <th>Categoría</th>
+                <th>Función dentro de la página auditada</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>&lt;header&gt;</code> y <code>&lt;nav&gt;</code></td>
+                <td>Estructura y navegación</td>
+                <td>Contienen el logotipo superior y el menú principal de enlaces del sitio.</td>
+              </tr>
+              <tr>
+                <td><code>&lt;main&gt;</code>, <code>&lt;section&gt;</code> y <code>&lt;article&gt;</code></td>
+                <td>Contenido principal</td>
+                <td>Separan bloques temáticos y unidades independientes de información.</td>
+              </tr>
+              <tr>
+                <td><code>&lt;h1&gt;</code> – <code>&lt;h3&gt;</code> y <code>&lt;p&gt;</code></td>
+                <td>Jerarquía textual</td>
+                <td>Organizan títulos, subtítulos y párrafos descriptivos para lectura y SEO.</td>
+              </tr>
+              <tr>
+                <td><code>&lt;img&gt;</code> y <code>&lt;a&gt;</code></td>
+                <td>Multimedia y enlaces</td>
+                <td>Muestran recursos gráficos con atributo <code>alt</code> y conectan rutas internas/externas.</td>
+              </tr>
+              <tr>
+                <td><code>&lt;footer&gt;</code></td>
+                <td>Pie de página</td>
+                <td>Agrupa créditos, información de contacto y enlaces secundarios al final del documento.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
