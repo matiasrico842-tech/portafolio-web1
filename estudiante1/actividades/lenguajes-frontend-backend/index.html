@@ -3,96 +3,239 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lenguajes de Programación en el Frontend y Backend</title>
+  <title>Lenguajes de Programación en el Backend</title>
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Lenguajes de Programación en el Frontend y Backend</h1>
-      <p class="text-light-emphasis mb-0">
-        Arquitectura cliente-servidor, funciones de cada capa y tecnologías principales del desarrollo web.
-      </p>
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <span class="badge text-bg-primary">U1 · Lenguajes de Programación</span>
     </div>
   </header>
 
   <main class="container py-5">
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿Cómo se divide una aplicación web?</h2>
-        <p class="text-muted">
-          El desarrollo web moderno separa las responsabilidades en dos capas principales que se comunican mediante peticiones y respuestas HTTP/HTTPS: el <strong>Frontend</strong> (todo lo que el usuario ve e interactúa en su navegador) y el <strong>Backend</strong> (la lógica interna, seguridad y acceso a datos que ocurre en el servidor).
-        </p>
-      </div>
+    <section class="p-4 p-md-5 mb-5 bg-white rounded shadow-sm border">
+      <h1 class="display-6 fw-bold mb-2">Investigación de Lenguajes de Programación en el Backend</h1>
+      <p class="lead text-muted mb-3">
+        Análisis de 10 lenguajes utilizados en el desarrollo backend: características principales, ventajas, desventajas y ejemplos de código.
+      </p>
+      <p class="mb-2"><strong>Estudiante:</strong> Matias Felipe Rico Rojas</p>
     </section>
 
-    <div class="row g-4 mb-4">
+    <section class="row g-4">
       <div class="col-md-6">
-        <section class="card h-100 shadow-sm">
+        <article class="card h-100 shadow-sm">
           <div class="card-body">
-            <h2 class="h4 fw-bold text-primary">Frontend (Lado del cliente)</h2>
-            <p class="text-muted">
-              Se ejecuta directamente en el navegador web del dispositivo del usuario. Su objetivo es presentar la información de forma clara, accesible y adaptable a distintas pantallas.
-            </p>
-            <h3 class="h6 fw-bold">Tecnologías fundamentales que se utilizan:</h3>
-            <ul class="mb-0">
-              <li><strong>HTML5:</strong> define la estructura, jerarquía y semántica del contenido (encabezados, párrafos, formularios, tablas).</li>
-              <li><strong>CSS3:</strong> controla la apariencia visual, colores, tipografías, distribución en grillas y diseño responsivo.</li>
-              <li><strong>JavaScript:</strong> añade interactividad, validación en tiempo real, eventos del usuario y actualización dinámica del DOM.</li>
-            </ul>
+            <h2 class="h5 card-title fw-bold">1. Ruby</h2>
+            <p class="text-muted small">Lenguaje interpretado, orientado a objetos y de código abierto, habitual con Ruby on Rails o Sinatra.</p>
+            <p class="small mb-1"><strong>Características:</strong> Tipado dinámico y fuerte, todo valor es un objeto, metaprogramación y sintaxis expresiva.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Desarrollo rápido (DRY), abundantes gemas y alta legibilidad.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Menor velocidad que lenguajes compilados, mayor consumo de RAM por hilo y menor uso en baja latencia.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>require 'sinatra'
+set :port, 8080
+get '/' do
+  content_type :json
+  { mensaje: 'Hola Mundo desde Backend con Ruby (Sinatra)' }.to_json
+end</code></pre>
           </div>
-        </section>
+        </article>
       </div>
 
       <div class="col-md-6">
-        <section class="card h-100 shadow-sm">
+        <article class="card h-100 shadow-sm">
           <div class="card-body">
-            <h2 class="h4 fw-bold text-success">Backend (Lado del servidor)</h2>
-            <p class="text-muted">
-              Se ejecuta en un servidor remoto. Procesa solicitudes, aplica reglas de negocio, autentica usuarios y consulta o guarda registros en bases de datos.
-            </p>
-            <h3 class="h6 fw-bold">Tecnologías fundamentales que se utilizan:</h3>
-            <ul class="mb-0">
-              <li><strong>Lenguajes de servidor:</strong> JavaScript (Node.js), Python, PHP, C# (.NET), Java y Go.</li>
-              <li><strong>Bases de datos:</strong> relacionales como MySQL, SQL Server o PostgreSQL, y no relacionales como MongoDB.</li>
-              <li><strong>APIs e intercambio:</strong> servicios REST que reciben y devuelven datos estructurados en formato JSON.</li>
-            </ul>
-          </div>
-        </section>
-      </div>
-    </div>
+            <h2 class="h5 card-title fw-bold">2. JavaScript (Node.js)</h2>
+            <p class="text-muted small">Ejecuta JavaScript en el servidor mediante el motor V8 con Event Loop e I/O no bloqueante.</p>
+            <p class="small mb-1"><strong>Características:</strong> I/O no bloqueante y orientado a eventos, tipado dinámico y débil, monohilo asíncrono y soporte nativo JSON.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Alta concurrencia liviana, mismo lenguaje en frontend y backend y ecosistema NPM.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Tareas pesadas de CPU pueden bloquear el hilo principal y riesgo de código enredado sin promesas o async/await.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>const express = require('express');
+const app = express();
+const port = 8080;
 
-    <section class="card shadow-sm">
-      <div class="card-body">
-        <h2 class="h5 fw-bold mb-3">Tabla comparativa Frontend vs. Backend</h2>
-        <div class="table-responsive">
-          <table class="table table-bordered table-striped align-middle mb-0">
-            <thead class="table-dark">
-              <tr>
-                <th>Criterio</th>
-                <th>Frontend</th>
-                <th>Backend</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Entorno de ejecución</td>
-                <td>Navegador web del cliente (Chrome, Brave, Firefox, Edge)</td>
-                <td>Servidor web / nube / contenedor</td>
-              </tr>
-              <tr>
-                <td>Responsabilidad principal</td>
-                <td>Interfaz gráfica, experiencia de usuario y consumo de servicios</td>
-                <td>Procesamiento de datos, seguridad, sesiones y persistencia</td>
-              </tr>
-              <tr>
-                <td>Lenguajes base</td>
-                <td>HTML, CSS, JavaScript</td>
-                <td>Node.js, Python, PHP, Java, C#, SQL</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+app.get('/', (req, res) => {
+  res.json({ mensaje: 'Hola Mundo desde Backend con Node.js' });
+});
+
+app.listen(port, () => {
+  console.log(`Servidor activo en el puerto ${port}`);
+});</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">3. C++</h2>
+            <p class="text-muted small">Lenguaje compilado de alto rendimiento, útil en microservicios intensivos o de baja latencia.</p>
+            <p class="small mb-1"><strong>Características:</strong> Compilado a código nativo, tipado estático y fuerte, control de memoria y multiparadigma.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Velocidad máxima, latencia mínima y bajo consumo de memoria.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Curva de aprendizaje exigente, sin recolector de basura automático y mayor tiempo de desarrollo.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>#include "crow.h"
+
+int main() {
+  crow::SimpleApp app;
+  CROW_ROUTE(app, "/")([]() {
+    return crow::json::wvalue({{"mensaje", "Hola Mundo desde Backend con C++"}});
+  });
+  app.port(8080).multithreaded().run();
+}</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">4. C#</h2>
+            <p class="text-muted small">Lenguaje de Microsoft sobre .NET, empleado en APIs escalables y microservicios empresariales.</p>
+            <p class="small mb-1"><strong>Características:</strong> Tipado estático con inferencia var, recolector de basura, LINQ y async/await.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Buen rendimiento, ecosistema sólido y soporte multiplataforma en .NET.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Consumo inicial de memoria moderado frente a binarios nativos y fuerte vínculo histórico con el ecosistema Microsoft.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>var builder = WebApplication.CreateBuilder(args);
+var app = builder.Build();
+
+app.MapGet("/", () => new { Mensaje = "Hola Mundo desde Backend con C# (.NET)" });
+app.Run("http://localhost:8080");</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">5. Perl</h2>
+            <p class="text-muted small">Lenguaje interpretado orientado al procesamiento de texto, scripts y sistemas heredados.</p>
+            <p class="small mb-1"><strong>Características:</strong> Expresiones regulares integradas, tipado dinámico y sintaxis influenciada por C y shell.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Manejo rápido de cadenas y archivos, módulos en CPAN y presencia común en UNIX/Linux.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Sintaxis difícil de leer en bases grandes y menor comunidad web actual.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>use Mojolicious::Lite;
+
+get '/' => sub {
+  my $c = shift;
+  $c->render(json => { mensaje => 'Hola Mundo desde Backend con Perl' });
+};
+
+app->start;</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">6. Scala</h2>
+            <p class="text-muted small">Combina programación orientada a objetos y funcional sobre la JVM para sistemas distribuidos.</p>
+            <p class="small mb-1"><strong>Características:</strong> Ejecución en JVM, tipado estático con inferencia, inmutabilidad y concurrencia por actores.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Código conciso, seguridad en compilación y buen desempeño en procesamiento distribuido.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Curva de aprendizaje compleja por su enfoque funcional y tiempos de compilación extensos.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>object BackendApp extends cask.MainRoutes {
+  @cask.get("/")
+  def home() = {
+    cask.Response(
+      ujson.Obj("mensaje" -> "Hola Mundo desde Backend con Scala"),
+      headers = Seq("Content-Type" -> "application/json")
+    )
+  }
+  initialize()
+}</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">7. Kotlin</h2>
+            <p class="text-muted small">Lenguaje moderno sobre la JVM, interoperable con Java y usado con frameworks como Ktor o Spring.</p>
+            <p class="small mb-1"><strong>Características:</strong> Null safety, interoperabilidad con Java, corrutinas y sintaxis concisa.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Menos código repetitivo que Java, fácil adopción en proyectos Java y buen soporte en IDEs.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Compilación algo más lenta en proyectos grandes y menor oferta de especialistas exclusivos en backend.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>import io.ktor.server.application.*
+import io.ktor.server.engine.*
+import io.ktor.server.netty.*
+import io.ktor.server.response.*
+import io.ktor.server.routing.*
+
+fun main() {
+  embeddedServer(Netty, port = 8080) {
+    routing {
+      get("/") {
+        call.respondText("{\"mensaje\": \"Hola Mundo desde Backend con Kotlin\"}")
+      }
+    }
+  }.start(wait = true)
+}</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">8. Java</h2>
+            <p class="text-muted small">Lenguaje consolidado sobre la JVM, ampliamente usado con Spring Boot en sistemas empresariales.</p>
+            <p class="small mb-1"><strong>Características:</strong> Orientado a objetos, tipado estático, portabilidad sobre JVM y recolección de basura.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Estabilidad bajo alta carga y ecosistema empresarial maduro.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Sintaxis más extensa en ejemplos simples y mayor uso inicial de memoria.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>package com.ejemplo.backend;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+import java.util.Map;
+
+@SpringBootApplication
+@RestController
+public class BackendApplication {
+  @GetMapping("/")
+  public Map&lt;String, String&gt; inicio() {
+    return Map.of("mensaje", "Hola Mundo desde Backend con Java (Spring)");
+  }
+}</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">9. PHP</h2>
+            <p class="text-muted small">Lenguaje de script del lado del servidor muy extendido en desarrollo web y frameworks como Laravel.</p>
+            <p class="small mb-1"><strong>Características:</strong> Orientado a web, tipado dinámico con soporte estático opcional, integración con bases de datos y ejecución sin estado.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Despliegue simple y económico, amplia documentación y curva de entrada accesible.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Inconsistencias heredadas en funciones antiguas y menor idoneidad para procesos persistentes en memoria.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>&lt;?php
+header('Content-Type: application/json; charset=utf-8');
+$respuesta = [
+  'mensaje' => 'Hola Mundo desde Backend con PHP'
+];
+echo json_encode($respuesta);
+?&gt;</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">10. Python</h2>
+            <p class="text-muted small">Lenguaje interpretado de sintaxis clara, usado en APIs con FastAPI o Django y servicios con datos/IA.</p>
+            <p class="small mb-1"><strong>Características:</strong> Tipado dinámico y fuerte, multiparadigma, soporte asíncrono con asyncio y amplio catálogo de librerías.</p>
+            <p class="small mb-1"><strong>Ventajas:</strong> Lectura sencilla, alta productividad y facilidad para integrar análisis de datos o modelos.</p>
+            <p class="small mb-3"><strong>Desventajas:</strong> Menor velocidad de ejecución frente a compilados y limitaciones de paralelismo nativo en CPU.</p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def inicio():
+    return {"mensaje": "Hola Mundo desde Backend con Python (FastAPI)"}</code></pre>
+          </div>
+        </article>
       </div>
     </section>
   </main>

@@ -7,75 +7,128 @@
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Consumo de APIs REST</h1>
-      <p class="text-light-emphasis mb-0">
-        Arquitectura REST, ciclo petición/respuesta HTTP, formato JSON y consumo asíncrono con <code>fetch</code>, <code>async</code> y <code>await</code>.
-      </p>
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <span class="badge text-bg-primary">Unidad 4 · Consumo de APIs REST</span>
     </div>
   </header>
 
   <main class="container py-5">
-    <!-- Explicación de qué es una API REST y cómo se consume -->
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿Qué es una API REST y cómo se consume desde JavaScript?</h2>
-        <p class="text-muted">
-          Una <strong>API REST</strong> expone recursos (como usuarios, publicaciones o productos) mediante URLs llamadas <em>endpoints</em> utilizando los métodos estándar de HTTP y devolviendo datos habitualmente en formato <strong>JSON</strong> (<em>JavaScript Object Notation</em>). Desde el frontend, JavaScript envía peticiones asíncronas con <code>fetch()</code> sin bloquear la interfaz.
-        </p>
-        <h3 class="h5 fw-bold mb-2">Conceptos clave que se utilizan</h3>
-        <ul class="mb-0">
-          <li><strong>Métodos HTTP:</strong> <code>GET</code> (consultar/leer datos), <code>POST</code> (crear un recurso), <code>PUT</code>/<code>PATCH</code> (actualizar) y <code>DELETE</code> (eliminar).</li>
-          <li><strong>Códigos de estado HTTP:</strong> <code>200</code> (OK), <code>201</code> (Creado), <code>400</code> (Solicitud incorrecta), <code>404</code> (No encontrado) y <code>500</code> (Error del servidor).</li>
-          <li><strong><code>fetch()</code> + <code>async</code>/<code>await</code> + <code>try...catch</code>:</strong> realizan la petición HTTP, convierten la respuesta con <code>response.json()</code> y manejan errores de red o respuesta de forma ordenada.</li>
-        </ul>
-      </div>
+    <section class="p-4 p-md-5 mb-4 bg-white rounded shadow-sm border">
+      <h1 class="display-6 fw-bold mb-2">Consumo de APIs REST</h1>
+      <p class="lead text-muted mb-3">
+        Síntesis del mapa mental elaborado en el cuaderno sobre API REST, ciclo request/response, formato JSON, consumo con <code>fetch</code>, <code>async</code> y <code>await</code>, métodos HTTP y códigos de estado HTTP.
+      </p>
+      <a href="img/" class="btn btn-sm btn-outline-secondary">Carpeta img/ (fotos del cuaderno)</a>
     </section>
 
-    <!-- Ejemplo práctico con JSON y simulación/consulta -->
-    <section class="card shadow-sm">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">Ejemplo de respuesta JSON y consumo con <code>fetch</code></h2>
-        <pre class="bg-dark text-white p-3 rounded small mb-3"><code>async function obtenerDatos(url) {
-  try {
-    const respuesta = await fetch(url);
-    if (!respuesta.ok) {
-      throw new Error(`Error HTTP: ${respuesta.status}`);
-    }
-    const datos = await respuesta.json();
-    return datos;
-  } catch (error) {
-    console.error("Fallo al consumir la API:", error);
-  }
-}</code></pre>
+    <section class="row g-4">
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">1. Qué es una API REST</h2>
+            <p class="small text-muted mb-0">
+              Es un puente o interfaz que permite a dos sistemas intercambiar datos de forma ordenada sobre el protocolo HTTP, operando sobre recursos identificados mediante rutas o URLs y siguiendo una arquitectura sin estado.
+            </p>
+          </div>
+        </article>
+      </div>
 
-        <button type="button" id="btn-simular-api" class="btn btn-primary btn-sm">Probar ejemplo de respuesta JSON</button>
-        <div id="salida-api" class="mt-3 p-3 bg-light border rounded small">
-          Haz clic en el botón para inspeccionar un ejemplo de estructura JSON devuelta por un endpoint REST.
-        </div>
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">2. Ciclo Request / Response</h2>
+            <p class="small text-muted mb-0">
+              Es el diálogo de dos mensajes entre el cliente (como el navegador o una aplicación frontend) y el servidor: el cliente envía una petición (<em>Request</em>) solicitando o enviando datos, y el servidor procesa la solicitud y devuelve una respuesta (<em>Response</em>) con el resultado y un código de estado.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">3. JSON (con ejemplo)</h2>
+            <p class="small text-muted mb-2">
+              Es un formato de texto plano estructurado en pares clave-valor, ligero y legible, utilizado habitualmente para transportar datos entre cliente y servidor en APIs REST.
+            </p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>{
+  "id": 1,
+  "lenguaje": "JavaScript",
+  "soportaAsync": true
+}</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">4. Fetch, async y await</h2>
+            <p class="small text-muted mb-2">
+              <code>fetch()</code> es el método nativo del navegador para realizar peticiones HTTP basadas en promesas; <code>async</code> marca una función como asíncrona y <code>await</code> pausa su ejecución dentro de la función hasta que la promesa se resuelva.
+            </p>
+            <pre class="bg-dark text-light p-3 rounded small mb-0"><code>async function obtenerDatos() {
+  const respuesta = await fetch("https://api.ejemplo.com/items");
+  const datos = await respuesta.json();
+  return datos;
+}</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">5. Métodos HTTP (verbos REST)</h2>
+            <ul class="small mb-0">
+              <li><strong>GET:</strong> consultar o leer datos de un recurso.</li>
+              <li><strong>POST:</strong> crear un nuevo registro o recurso en el servidor.</li>
+              <li><strong>PUT:</strong> reemplazar completamente un recurso existente.</li>
+              <li><strong>PATCH:</strong> modificar únicamente algunos campos específicos de un recurso.</li>
+              <li><strong>DELETE:</strong> eliminar un recurso mediante su identificador (ID).</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">6. Códigos de estado HTTP</h2>
+            <ul class="small mb-0">
+              <li><strong>2xx (éxito):</strong> la operación se realizó correctamente (por ejemplo, <code>200 OK</code> o <code>201 Created</code>).</li>
+              <li><strong>4xx (error del cliente):</strong> fallo originado por la petición del usuario o navegador (por ejemplo, <code>400 Bad Request</code>, <code>401 Unauthorized</code> o <code>404 Not Found</code>).</li>
+              <li><strong>5xx (error del servidor):</strong> fallo interno en el servidor o backend al procesar la solicitud (por ejemplo, <code>500 Internal Server Error</code>).</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12">
+        <article class="card shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold mb-3">Mapa mental en el cuaderno</h2>
+            <p class="small text-muted mb-3">
+              
+            </p>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <img src="img/mapa-mental-1.jpg" class="img-fluid rounded border" alt="Mapa mental en cuaderno: API REST, ciclo request/response, JSON y fetch/async/await">
+              </div>
+              <div class="col-md-6">
+                <img src="img/mapa-mental-2.jpg" class="img-fluid rounded border" alt="Mapa mental en cuaderno: métodos HTTP y códigos de estado HTTP">
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
   </main>
 
   <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script>
-    const btnApi = document.getElementById("btn-simular-api");
-    const salidaApi = document.getElementById("salida-api");
-
-    btnApi.addEventListener("click", async () => {
-      const ejemploJson = {
-        estadoHTTP: 200,
-        recurso: "practicas",
-        total: 2,
-        elementos: [
-          { id: 1, tema: "Selectores del DOM en JavaScript", completado: true },
-          { id: 2, tema: "Consumo de APIs REST", completado: true }
-        ]
-      };
-      const textoFormateado = await Promise.resolve(JSON.stringify(ejemploJson, null, 2));
-      salidaApi.innerHTML = `<pre class="mb-0"><code>${textoFormateado}</code></pre>`;
-    });
-  </script>
 </body>
 </html>

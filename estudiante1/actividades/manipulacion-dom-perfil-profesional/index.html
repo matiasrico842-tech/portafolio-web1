@@ -7,94 +7,195 @@
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Manipulación del DOM y perfil profesional</h1>
-      <p class="text-light-emphasis mb-0">
-        Modificación dinámica de texto, estilos, clases, atributos, eventos y nodos del DOM aplicada a un sitio de perfil profesional.
-      </p>
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <a href="https://portafolio-elon.42web.io/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">
+        Ver sitio en línea (42web)
+      </a>
     </div>
   </header>
 
   <main class="container py-5">
-    <!-- Explicación de qué es manipular el DOM y qué recursos se usan -->
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿Qué es la manipulación del DOM y para qué sirve?</h2>
-        <p class="text-muted">
-          Manipular el DOM significa alterar la estructura, el contenido o la apariencia de una página en tiempo real desde JavaScript en respuesta a acciones del usuario (como clics, escritura o envío de formularios), sin necesidad de recargar todo el documento.
-        </p>
-        <h3 class="h5 fw-bold mb-2">Operaciones y propiedades principales</h3>
-        <ul class="mb-0">
-          <li><strong>Texto y contenido:</strong> <code>textContent</code> y <code>innerHTML</code> para actualizar títulos, descripciones o bloques de información.</li>
-          <li><strong>Clases y estilos:</strong> <code>classList.add()</code>, <code>classList.remove()</code>, <code>classList.toggle()</code> y <code>style</code> para cambiar apariencia o estados visuales.</li>
-          <li><strong>Atributos:</strong> <code>getAttribute()</code> y <code>setAttribute()</code> para leer o modificar atributos como <code>src</code>, <code>alt</code> o <code>href</code>.</li>
-          <li><strong>Eventos y nodos:</strong> <code>addEventListener()</code> para reaccionar a interacciones, y <code>createElement()</code> / <code>appendChild()</code> para añadir nuevos elementos al DOM.</li>
-        </ul>
+    <section class="p-4 p-md-5 mb-4 bg-white rounded shadow-sm border">
+      <h1 class="display-6 fw-bold mb-2">Manipulación del DOM y perfil profesional</h1>
+      <p class="lead text-muted mb-3">
+        Investigación sobre manipulación del DOM con JavaScript ejemplificada con un sitio multipágina de perfil profesional (Datos personales y contacto, Perfil profesional, Experiencia laboral, Formación académica, Proyectos y Referencias) con CSS y JS separados.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="https://portafolio-elon.42web.io/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+          https://portafolio-elon.42web.io/
+        </a>
+        <a href="img/" class="btn btn-sm btn-outline-secondary">
+          Carpeta img/
+        </a>
       </div>
     </section>
 
-    <!-- Ejemplo práctico de perfil profesional con manipulación del DOM -->
-    <section class="card shadow-sm">
-      <div class="card-body">
-        <div class="row g-4 align-items-center">
-          <div class="col-md-4 text-center">
-            <img id="foto-perfil-dom" src="img/foto-perfil.png" alt="Foto de perfil profesional" class="img-fluid rounded border mb-2" style="max-height: 220px; object-fit: cover;">
-            <p class="small text-muted mb-0"><code>img/foto-perfil.png</code></p>
+    <section class="row g-4 mb-4">
+      <div class="col-lg-5">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold mb-3">Datos personales y contacto</h2>
+            <div class="text-center mb-3">
+              <img id="foto-perfil-demo" src="img/foto-perfil.png" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/8/85/Elon_Musk_Royal_Society_%28crop1%29.jpg'" alt="Elon Reeve Musk" class="rounded-circle border" style="width: 130px; height: 130px; object-fit: cover;">
+            </div>
+            <h3 id="nombre-perfil" class="h6 fw-bold text-center mb-1">Elon Reeve Musk</h3>
+            <p class="text-muted small text-center mb-3">Director General y Visionario Tecnológico</p>
+            <ul class="list-group list-group-flush small">
+              <li class="list-group-item"><strong>Email:</strong> elon@spacex.com</li>
+              <li class="list-group-item"><strong>Ubicación:</strong> Austin, Texas, EE. UU.</li>
+              <li class="list-group-item"><strong>Enfoque:</strong> Exploración espacial, IA y Energías Renovables</li>
+            </ul>
           </div>
-          <div class="col-md-8">
-            <span id="badge-rol-dom" class="badge text-bg-primary mb-2">Estudiante de Ingeniería / Desarrollo Web</span>
-            <h2 id="nombre-perfil-dom" class="h4 fw-bold">Matias Felipe Rico Rojas</h2>
-            <p id="bio-perfil-dom" class="text-muted">
-              Desarrollo de aplicaciones web, algoritmos en C++, bases de datos y proyectos con microcontroladores y redes.
-            </p>
+        </article>
+      </div>
 
-            <div class="d-flex flex-wrap gap-2 mb-3">
-              <button type="button" id="btn-cambiar-rol" class="btn btn-primary btn-sm">Cambiar enfoque de perfil</button>
-              <button type="button" id="btn-agregar-habilidad" class="btn btn-outline-success btn-sm">Agregar habilidad al DOM</button>
+      <div class="col-lg-7">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold mb-3">Secciones del sitio de perfil</h2>
+
+            <div class="mb-3">
+              <h3 class="h6 fw-bold mb-1">Perfil profesional</h3>
+              <p class="small text-muted mb-0">
+                Emprendedor e ingeniero enfocado en ingeniería aeroespacial aplicada, diseño de productos de alta complejidad, manufactura avanzada e inteligencia artificial.
+              </p>
             </div>
 
-            <div id="lista-habilidades-dom" class="d-flex flex-wrap gap-2">
-              <span class="badge text-bg-secondary">HTML5</span>
-              <span class="badge text-bg-secondary">CSS3 / Bootstrap</span>
-              <span class="badge text-bg-secondary">JavaScript DOM</span>
+            <div class="mb-3">
+              <h3 class="h6 fw-bold mb-1">Experiencia laboral</h3>
+              <ul class="small mb-0">
+                <li><strong>CEO y Fundador - SpaceX (2002 - Presente):</strong> desarrollo de cohetes reutilizables (Falcon, Starship).</li>
+                <li><strong>CEO y Arquitecto de Productos - Tesla (2004 - Presente):</strong> vehículos eléctricos sustentables, almacenamiento energético y conducción autónoma.</li>
+              </ul>
+            </div>
+
+            <div class="mb-3">
+              <h3 class="h6 fw-bold mb-1">Formación académica</h3>
+              <div class="table-responsive">
+                <table class="table table-sm table-bordered mb-0 small">
+                  <thead class="table-light">
+                    <tr>
+                      <th>Título / Grado</th>
+                      <th>Institución</th>
+                      <th>Año</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Licenciatura en Física</td>
+                      <td>Universidad de Pensilvania</td>
+                      <td>1995</td>
+                    </tr>
+                    <tr>
+                      <td>Licenciatura en Economía</td>
+                      <td>Wharton School (Universidad de Pensilvania)</td>
+                      <td>1995</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <h3 class="h6 fw-bold mb-1">Proyectos personales o profesionales</h3>
+              <p class="small text-muted mb-0">
+                <strong>Starship &amp; Falcon</strong> (transporte espacial reutilizable a la Luna y Marte) y <strong>Neuralink</strong> (interfaces cerebro-computadora de banda ancha).
+              </p>
+            </div>
+
+            <div>
+              <h3 class="h6 fw-bold mb-1">Referencias laborales</h3>
+              <p class="small text-muted mb-0">
+                <strong>Gwynne Shotwell</strong> (Presidenta y COO de SpaceX · gwynne@spacex.com) y <strong>JB Straubel</strong> (Cofundador y Ex-CTO de Tesla · contacto@redwoodmaterials.com).
+              </p>
             </div>
           </div>
-        </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="row g-4">
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 fw-bold">1. Cambiar el contenido</h2>
+            <p class="small text-muted">Modifica el texto visible de un nodo con <code>textContent</code> o su estructura HTML con <code>innerHTML</code>.</p>
+            <pre class="bg-dark text-light p-2 rounded small mb-0"><code>nuevoParrafo.textContent = "Este elemento fue creado dinámicamente.";</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 fw-bold">2. Modificar los estilos CSS</h2>
+            <p class="small text-muted">Cambia propiedades de estilo en línea directamente desde el objeto <code>style</code> del elemento.</p>
+            <pre class="bg-dark text-light p-2 rounded small mb-0"><code>elemento.style.color = "#0d6efd";</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 fw-bold">3. Agregar o quitar clases</h2>
+            <p class="small text-muted">Administra clases CSS con <code>classList.add()</code>, <code>classList.remove()</code> y <code>classList.toggle()</code>.</p>
+            <pre class="bg-dark text-light p-2 rounded small mb-0"><code>tituloPrincipal.classList.toggle("text-info");
+tituloPrincipal.classList.toggle("fw-bold");</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 fw-bold">4. Consultar y modificar atributos</h2>
+            <p class="small text-muted">Lee o actualiza atributos como <code>src</code>, <code>href</code> o <code>alt</code> mediante <code>getAttribute()</code> y <code>setAttribute()</code>.</p>
+            <pre class="bg-dark text-light p-2 rounded small mb-0"><code>const ruta = imagen.getAttribute("src");
+imagen.setAttribute("alt", "Nueva descripción");</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 fw-bold">5. Escuchar eventos (3 formas)</h2>
+            <p class="small text-muted">Incluye <code>addEventListener("DOMContentLoaded", ...)</code>, <code>addEventListener("click", ...)</code> y manejadores directos como <code>onclick</code> o <code>onsubmit</code>.</p>
+            <pre class="bg-dark text-light p-2 rounded small mb-0"><code>document.addEventListener("DOMContentLoaded", () => {});
+tituloPrincipal.addEventListener("click", () => {});
+boton.onclick = () => {};</code></pre>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 fw-bold">6. Crear, insertar y eliminar elementos</h2>
+            <p class="small text-muted">Crea nodos con <code>document.createElement()</code>, los agrega con <code>appendChild()</code> o <code>append()</code> y los quita con <code>remove()</code>.</p>
+            <pre class="bg-dark text-light p-2 rounded small mb-0"><code>const nuevoParrafo = document.createElement("p");
+document.body.appendChild(nuevoParrafo);
+nuevoParrafo.remove();</code></pre>
+          </div>
+        </article>
       </div>
     </section>
   </main>
 
   <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
   <script>
-    const btnRol = document.getElementById("btn-cambiar-rol");
-    const btnHab = document.getElementById("btn-agregar-habilidad");
-    const badgeRol = document.getElementById("badge-rol-dom");
-    const bioPerfil = document.getElementById("bio-perfil-dom");
-    const listaHab = document.getElementById("lista-habilidades-dom");
-
-    let alternado = false;
-    btnRol.addEventListener("click", () => {
-      alternado = !alternado;
-      if (alternado) {
-        badgeRol.textContent = "Frontend & Sistemas Embebidos";
-        badgeRol.className = "badge text-bg-success mb-2";
-        bioPerfil.textContent = "Enfocado en interfaces web responsivas con Bootstrap y JavaScript, junto con programación de microcontroladores y control de versiones con Git.";
-      } else {
-        badgeRol.textContent = "Estudiante de Ingeniería / Desarrollo Web";
-        badgeRol.className = "badge text-bg-primary mb-2";
-        bioPerfil.textContent = "Desarrollo de aplicaciones web, algoritmos en C++, bases de datos y proyectos con microcontroladores y redes.";
+    document.addEventListener("DOMContentLoaded", () => {
+      const nombrePerfil = document.getElementById("nombre-perfil");
+      if (nombrePerfil) {
+        nombrePerfil.addEventListener("click", () => {
+          nombrePerfil.classList.toggle("text-primary");
+        });
       }
-    });
-
-    const habilidadesExtra = ["Git & GitHub", "APIs REST / JSON", "SQL / Bases de datos", "C++"];
-    let idxHab = 0;
-    btnHab.addEventListener("click", () => {
-      const nueva = document.createElement("span");
-      nueva.className = "badge text-bg-dark";
-      nueva.textContent = habilidadesExtra[idxHab % habilidadesExtra.length];
-      listaHab.appendChild(nueva);
-      idxHab++;
     });
   </script>
 </body>

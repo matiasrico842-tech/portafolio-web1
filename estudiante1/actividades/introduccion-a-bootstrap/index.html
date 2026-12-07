@@ -1,60 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Introducción a bootstrap</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>U3 · Introducción a Bootstrap</title>
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+  <style>
+    .parrafo {
+      color: gold;
+      background-color: blue;
+    }
+  </style>
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Introducción a bootstrap</h1>
-      <p class="text-light-emphasis mb-0">
-        Fundamentos de Bootstrap en local: sistema de grillas de 12 columnas, utilidades y componentes listos para usar.
-      </p>
+  <header class="bg-dark text-white py-2 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <span class="badge text-bg-primary">U3 · Bootstrap 1</span>
     </div>
   </header>
 
-  <main class="container py-5">
-    <!-- Explicación de qué es y qué se usa -->
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿Qué es Bootstrap y para qué sirve?</h2>
-        <p class="text-muted">
-          Bootstrap es un framework frontend (HTML, CSS y JavaScript) orientado al diseño <em>mobile-first</em> y responsivo. Permite construir interfaces ordenadas y adaptables sin escribir todo el sistema de columnas o componentes desde cero, utilizando los archivos compilados de forma local (<code>bootstrap.min.css</code> y <code>bootstrap.bundle.min.js</code>).
-        </p>
-        <h3 class="h5 fw-bold mb-2">Conceptos y clases principales utilizadas</h3>
-        <ul class="mb-0">
-          <li><strong>Contenedores (<code>.container</code>):</strong> centran el contenido y aplican márgenes horizontales adaptables según el ancho de pantalla.</li>
-          <li><strong>Sistema de grilla (<code>.row</code> y <code>.col-*</code>):</strong> divide el ancho disponible en 12 columnas flexibles que se reacomodan automáticamente en móviles, tabletas y escritorio.</li>
-          <li><strong>Utilidades de espaciado y color:</strong> clases como <code>p-4</code>, <code>mb-4</code>, <code>bg-white</code>, <code>text-muted</code> o <code>shadow-sm</code> agilizan márgenes, rellenos, fondos y bordes.</li>
-          <li><strong>Componentes (<code>.card</code>, <code>.btn</code>, <code>.table</code>):</strong> bloques visuales listos para tarjetas, botones, tablas y elementos interactivos.</li>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#componentes">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#grilla-aura">Pricing</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown link
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
         </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5" id="componentes">
+    <section class="mb-5">
+      <h1 class="mb-3">Hello, world!</h1>
+
+      <p class="parrafo p-3 rounded">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum odio, at consequuntur a atque, expedita incidunt quis assumenda dicta ab velit tempore nobis repellendus, odit eveniet minima deserunt. Consectetur, dolorum.
+      </p>
+
+      <p class="p-3 bg-white rounded border">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Numquam commodi vitae aut eius maxime laborum exercitationem cumque esse. Doloribus vero saepe repudiandae modi? Temporibus facilis nobis totam, veniam consequuntur laudantium?
+      </p>
+
+      <div class="d-flex flex-wrap gap-2 my-4">
+        <button type="button" class="btn btn-outline-dark">Botoncito</button>
+        <button type="button" class="btn btn-light border">crocky</button>
+        <button type="button" class="btn btn-primary">Chicken grill</button>
+        <button type="button" class="btn btn-secondary">HOT burguer</button>
+        <button type="button" class="btn btn-success">poke burguer</button>
+        <button type="button" class="btn btn-danger">toño</button>
+        <button type="button" class="btn btn-warning">67</button>
+        <button type="button" class="btn btn-info">69</button>
+        <button type="button" class="btn btn-light border">o lele o lala</button>
+        <button type="button" class="btn btn-dark">goku</button>
+        <button type="button" class="btn btn-link">Link</button>
+      </div>
+
+      <div class="table-responsive mb-4">
+        <table class="table bg-white rounded shadow-sm">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">First</th>
+              <th scope="col">Last</th>
+              <th scope="col">Handle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>67</td>
+              <td>Otto</td>
+              <td>@mdo</td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>toño</td>
+              <td>Thornton</td>
+              <td>@fat</td>
+            </tr>
+            <tr>
+              <th scope="row">3</th>
+              <td>John</td>
+              <td>Doe</td>
+              <td>@social</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card shadow-sm" style="width: 18rem;">
+        <img src="https://images3.memedroid.com/images/UPLOADED956/631e91563a364.jpeg" class="card-img-top" alt="7 minutos">
+        <div class="card-body">
+          <p class="card-text">7 MINUTOS!!!!!</p>
+          <a href="#grilla-aura" class="btn btn-primary">7 MINUTOS!!!!!</a>
+        </div>
       </div>
     </section>
 
-    <!-- Ejemplo práctico con grilla y componentes -->
-    <section class="card shadow-sm">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">Ejemplo práctico de grilla y tarjeta</h2>
-        <div class="row g-4 align-items-center">
-          <div class="col-md-5">
-            <img src="img/aura-laura.png" alt="Ejemplo visual en práctica de introducción a Bootstrap" class="img-fluid rounded border">
-          </div>
-          <div class="col-md-7">
-            <span class="badge text-bg-primary mb-2">Grilla 12 columnas</span>
-            <h3 class="h5 fw-bold">Distribución adaptable (<code>col-md-5</code> + <code>col-md-7</code>)</h3>
-            <p class="text-muted">
-              En pantallas medianas o mayores (<code>md</code>), estos dos bloques comparten la fila; en pantallas pequeñas se apilan uno debajo del otro automáticamente.
-            </p>
-            <button type="button" class="btn btn-primary" onclick="document.getElementById('demo-bs').classList.toggle('d-none')">
-              Alternar nota de ejemplo
-            </button>
-            <div id="demo-bs" class="alert alert-info mt-3 mb-0 d-none">
-              Este mensaje usa la clase <code>.alert</code> y <code>.alert-info</code> de Bootstrap.
-            </div>
-          </div>
+    <section id="grilla-aura">
+      <h2 class="h4 fw-bold mb-3">Sistema de grillas con Bootstrap</h2>
+
+      <div class="row g-2 mb-2">
+        <div class="col-12 bg-info p-3 rounded">
+          <div class="fw-bold mb-2">AURA O LAURA</div>
+          <img src="https://i.scdn.co/image/ab67616d00001e02516c6586c059b17de1b7b4c3" alt="Aura o Laura" class="img-fluid rounded" style="max-width: 400px;">
+        </div>
+      </div>
+
+      <div class="row g-2 mb-2">
+        <div class="col-md-8 bg-secondary text-white p-3 rounded">
+          <p class="mb-2">Aura es el rastro, la energía o el carisma que proyecta una persona o cosa, y se define según el área en la que se use:</p>
+          <ul class="mb-0">
+            <li>Aura es un síntoma médico que avisa con destellos de luz o mareos antes de que comience una migraña.</li>
+            <li>Aura es la presencia o el estilo que en redes sociales describe a alguien con mucho carisma y una actitud magnética.</li>
+            <li>Aura es el campo de energía que, según creencias espirituales, rodea el cuerpo de los seres vivos en forma de luz.</li>
+            <li>Aura es un soplo de viento suave o el halo de prestigio que acompaña a una persona respetada.</li>
+          </ul>
+        </div>
+        <div class="col-md-4 bg-danger text-white p-3 rounded">
+          <p class="mb-2">La frase «Tung Tung Tung Sahur» no tiene un significado espiritual real o ancestral, sino que es un fenómeno viral de internet de tipo brainrot que nació de la cultura de memes.</p>
+          <p class="mb-0">Sin embargo, el origen de los términos que componen el meme sí está conectado con una tradición religiosa real, y su posterior evolución en redes sociales creó una especie de "mitología" o chiste espiritual.</p>
+        </div>
+      </div>
+
+      <div class="row g-2">
+        <div class="col-12 bg-warning p-3 rounded">
+          Una batalla de aura (u “aura battle”) es un fenómeno viral y una competencia real surgida en redes sociales, donde dos personas se enfrentan cara a cara para demostrar quién tiene más carisma, presencia, estilo y actitud imponente sin ningún tipo de violencia física o verbal.
+          Aunque comenzó como un formato de meme o broma digital sobre sumar o restar "puntos de aura", se transformó en un espectáculo callejero real organizado en plazas de países de América Latina (como México, Argentina, Brasil, Perú y Bolivia) y España.
+        </div>
+        <div class="col-12 bg-info p-3 rounded">
+          <img src="https://i.ytimg.com/vi/D3N6l2kpr9Q/maxresdefault.jpg" alt="Batalla de aura extrema" class="img-fluid rounded mb-2" style="max-width: 500px;">
+          <div class="fw-bold">BATALLA DE AURA EXTREMA!!!!</div>
         </div>
       </div>
     </section>

@@ -3,59 +3,142 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Etiquetas semánticas</title>
+  <title>U3 · Etiquetas semánticas HTML5</title>
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Etiquetas semánticas</h1>
-      <p class="text-light-emphasis mb-0">
-        Uso de elementos semánticos de HTML5 para dar significado estructural al documento web.
-      </p>
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <span class="badge text-bg-primary">U3 · Etiquetas semánticas</span>
     </div>
   </header>
 
   <main class="container py-5">
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿Qué son las etiquetas semánticas y por qué reemplazan el exceso de <code>&lt;div&gt;</code>?</h2>
-        <p class="text-muted mb-0">
-          Una etiqueta semántica describe claramente el rol del contenido que encierra tanto para el navegador como para tecnologías de asistencia (lectores de pantalla) y motores de búsqueda. A diferencia de un <code>&lt;div&gt;</code> genérico, etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code> y <code>&lt;footer&gt;</code> comunican la arquitectura de la página de forma explícita.
-        </p>
-      </div>
+    <section class="p-4 p-md-5 mb-4 bg-white rounded shadow-sm border">
+      <h1 class="display-6 fw-bold mb-2">Etiquetas semánticas HTML5</h1>
+      <p class="lead text-muted mb-0">
+        Comparación entre maquetación con contenedores genéricos (<code>&lt;div&gt;</code>) y estructura semántica (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code> y <code>&lt;footer&gt;</code>) con contenido descriptivo.
+      </p>
     </section>
 
-    <div class="row g-4">
-      <div class="col-lg-7">
+    <section class="row g-4 mb-4">
+      <div class="col-md-6">
         <article class="card h-100 shadow-sm">
           <div class="card-body">
-            <h2 class="h5 fw-bold mb-3">Ejemplo de distribución semántica</h2>
+            <h2 class="h5 card-title fw-bold">Estructura no semántica con &lt;div&gt;</h2>
             <p class="small text-muted">
-              En este mismo documento se emplea <code>&lt;header&gt;</code> para la cabecera, <code>&lt;main&gt;</code> para el cuerpo principal, <code>&lt;article&gt;</code> para el contenido central y <code>&lt;aside&gt;</code> para el glosario lateral.
+              Agrupa bloques visuales mediante clases genéricas (<code>.header</code>, <code>.nav</code>, <code>.main</code>, <code>.article</code>, <code>.section</code>) sin aportar significado estructural propio al navegador ni a lectores de pantalla.
             </p>
-            <img src="img/seccion1.png" alt="Diagrama o captura de estructura semántica HTML5" class="img-fluid rounded border" style="max-height: 240px;">
+            <div class="p-3 rounded bg-primary text-white mb-2">
+              <div class="fw-bold small">Bloque de encabezado (.header / .nav)</div>
+              <ul class="small mb-0">
+                <li>Inicio</li>
+                <li>Producto</li>
+                <li>Menú producto</li>
+              </ul>
+            </div>
+            <div class="p-3 rounded bg-light border">
+              <div class="fw-bold small mb-2">Bloque de contenido (.main / .article / .section)</div>
+              <img src="https://tse1.mm.bing.net/th/id/OIP.2ZD1LGgbHfFKfb1deSksrQHaHa?r=0&w=960&h=960&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid rounded" alt="Ejemplo de maquetación con contenedores div" style="max-height: 180px; object-fit: cover;">
+            </div>
           </div>
         </article>
       </div>
 
-      <aside class="col-lg-5">
-        <section class="card h-100 shadow-sm">
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
           <div class="card-body">
-            <h2 class="h5 fw-bold mb-3">Función de cada etiqueta</h2>
-            <ul class="list-group list-group-flush small">
-              <li class="list-group-item"><strong><code>&lt;header&gt;</code>:</strong> encabezado introductorio o barra superior.</li>
-              <li class="list-group-item"><strong><code>&lt;nav&gt;</code>:</strong> bloque principal de enlaces de navegación.</li>
-              <li class="list-group-item"><strong><code>&lt;main&gt;</code>:</strong> contenido central y único del documento.</li>
-              <li class="list-group-item"><strong><code>&lt;section&gt;</code>:</strong> agrupación temática con encabezado propio.</li>
-              <li class="list-group-item"><strong><code>&lt;article&gt;</code>:</strong> pieza de contenido independiente y reutilizable.</li>
-              <li class="list-group-item"><strong><code>&lt;aside&gt;</code>:</strong> contenido complementario o barra lateral.</li>
-              <li class="list-group-item"><strong><code>&lt;footer&gt;</code>:</strong> pie de página con créditos o enlaces finales.</li>
+            <h2 class="h5 card-title fw-bold">Ventajas de las etiquetas semánticas</h2>
+            <ul class="small mb-0">
+              <li><strong>Accesibilidad:</strong> facilitan la navegación a lectores de pantalla y tecnologías de asistencia.</li>
+              <li><strong>SEO y legibilidad:</strong> ayudan a buscadores y desarrolladores a identificar encabezados, navegación, contenido principal y pie de página.</li>
+              <li><strong>Mantenimiento claro:</strong> cada sección cumple un rol definido dentro del documento HTML5.</li>
             </ul>
           </div>
-        </section>
-      </aside>
-    </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="row g-4">
+      <div class="col-lg-8">
+        <article class="card shadow-sm mb-4">
+          <div class="card-body bg-success-subtle rounded">
+            <h2 class="h5 card-title fw-bold">&lt;header&gt; y &lt;nav&gt;</h2>
+            <p class="small mb-2">
+              Encabezado introductorio y menú principal de navegación del sitio.
+            </p>
+            <nav aria-label="Navegación de ejemplo">
+              <ul class="nav nav-pills small">
+                <li class="nav-item"><a class="nav-link active" href="#sec1">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sec2">Producto</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sec2">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sec3">Nuestros clientes</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pie-pagina">Contacto</a></li>
+              </ul>
+            </nav>
+          </div>
+        </article>
+
+        <article class="card shadow-sm mb-4" id="sec1">
+          <div class="card-body">
+            <section>
+              <h2 class="h5 fw-bold">Sección 1: Jerarquía del documento</h2>
+              <p class="small text-muted">
+                Organizar una página con etiquetas semánticas permite separar la cabecera, el área principal, los bloques complementarios y el pie de página sin depender únicamente de etiquetas <code>&lt;div&gt;</code> anidadas.
+              </p>
+              <img src="https://tse1.mm.bing.net/th/id/OIP.5-YYF6gF1RfpRl47aPJZmAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid rounded border" alt="Ilustración para la sección 1 sobre jerarquía semántica" style="max-height: 180px; object-fit: cover;">
+            </section>
+          </div>
+        </article>
+
+        <article class="card shadow-sm mb-4" id="sec2">
+          <div class="card-body">
+            <section>
+              <h2 class="h5 fw-bold">Sección 2: Artículos y secciones</h2>
+              <p class="small text-muted">
+                La etiqueta <code>&lt;article&gt;</code> representa una unidad de contenido independiente y autocontenida, mientras que <code>&lt;section&gt;</code> agrupa temáticas relacionadas dentro de la página.
+              </p>
+              <img src="https://tse4.mm.bing.net/th/id/OIP.Vb7Fp1adkCsLZatkV4EItQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid rounded border" alt="Ilustración para la sección 2 sobre artículos y secciones" style="max-height: 180px; object-fit: cover;">
+            </section>
+          </div>
+        </article>
+
+        <article class="card shadow-sm" id="sec3">
+          <div class="card-body">
+            <section>
+              <h2 class="h5 fw-bold">Sección 3: Buenas prácticas de HTML5</h2>
+              <p class="small text-muted">
+                Definir correctamente el idioma del documento, utilizar encabezados en orden y escribir textos descriptivos en lugar de relleno mejora la calidad técnica de cada entrega web.
+              </p>
+              <img src="https://tse2.mm.bing.net/th/id/OIP.U7CHNyVGLueSxsf3GqXhNgHaHc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid rounded border" alt="Ilustración para la sección 3 sobre buenas prácticas HTML5" style="max-height: 180px; object-fit: cover;">
+            </section>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-4">
+        <aside class="card shadow-sm bg-primary text-white mb-4">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">&lt;aside&gt; · Contenido complementario</h2>
+            <p class="small mb-0">
+              Sección lateral o complementaria que acompaña al contenido principal con notas, referencias rápidas o información relacionada.
+            </p>
+          </div>
+        </aside>
+
+        <footer class="card shadow-sm bg-dark text-white" id="pie-pagina">
+          <div class="card-body">
+            <h2 class="h6 card-title fw-bold">&lt;footer&gt; · Pie de página</h2>
+            <p class="small mb-0">
+              Información de cierre, autoría y contacto del documento.
+            </p>
+          </div>
+        </footer>
+      </div>
+    </section>
   </main>
 
   <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>

@@ -3,103 +3,429 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alternativas</title>
+  <title>U5 · Alternativas de Control de Versiones y Alojamiento</title>
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Alternativas</h1>
-      <p class="text-light-emphasis mb-0">
-        Comparativa de sistemas de control de versiones (distribuidos y centralizados) y plataformas de alojamiento en la nube y autoalojadas.
-      </p>
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <span class="badge text-bg-primary">U5 · Alternativas</span>
     </div>
   </header>
 
   <main class="container py-5">
-    <!-- Explicación de qué son y cómo se clasifican -->
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿Qué alternativas existen a Git y GitHub?</h2>
-        <p class="text-muted">
-          Aunque <strong>Git</strong> y <strong>GitHub</strong> son el estándar más extendido en el desarrollo web actual, existen otras herramientas para gestionar el historial de código y alojar repositorios. Estas alternativas se agrupan en <strong>sistemas de control de versiones</strong> (motores que registran cambios) y <strong>plataformas de alojamiento</strong> (servicios en la nube o autoalojados que añaden gestión de equipos, revisión de código e integración continua).
-        </p>
-        <div class="row g-4">
-          <div class="col-md-6">
-            <h3 class="h5 fw-bold">Sistemas distribuidos vs. centralizados</h3>
-            <ul class="mb-0">
-              <li><strong>Distribuidos (Git, Mercurial):</strong> cada desarrollador conserva una copia completa del repositorio y su historial en local, permitiendo trabajar sin conexión y fusionar ramas rápidamente.</li>
-              <li><strong>Centralizados (Apache Subversion / SVN, Perforce Helix Core):</strong> existe un único servidor central con el historial completo; los usuarios descargan solo los archivos de trabajo y dependen de conexión al servidor para confirmar cambios.</li>
-            </ul>
-          </div>
-          <div class="col-md-6">
-            <h3 class="h5 fw-bold">Plataformas en la nube vs. autoalojadas</h3>
-            <ul class="mb-0">
-              <li><strong>En la nube (GitLab, Bitbucket, Azure Repos):</strong> infraestructura administrada por el proveedor, listas para usar en equipos remotos con <em>Pull/Merge Requests</em> y pipelines CI/CD integrados.</li>
-              <li><strong>Autoalojadas / Self-hosted (Gitea, Forgejo, GitLab Self-Managed):</strong> se instalan en servidores propios de la empresa o institución, otorgando control total sobre privacidad, almacenamiento y políticas internas.</li>
-            </ul>
-          </div>
-        </div>
+    <section class="p-4 p-md-5 mb-5 bg-white rounded shadow-sm border">
+      <h1 class="display-6 fw-bold mb-2">Alternativas a Git y Plataformas Alternativas a GitHub</h1>
+      <p class="lead text-muted mb-3">
+        Software de control de versiones (distribuidos y centralizados) y plataformas de alojamiento (en la nube y autoalojadas).
+      </p>
+      <p class="small text-muted mb-3">
+        El control de versiones registra los cambios en los archivos de un proyecto para recuperar versiones anteriores y coordinar el trabajo en equipo, mientras que una plataforma de alojamiento guarda repositorios y facilita la colaboración en línea o en red privada.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="#control-versiones" class="btn btn-sm btn-outline-dark">1. Control de versiones</a>
+        <a href="#plataformas" class="btn btn-sm btn-outline-dark">2. Plataformas de alojamiento</a>
+        <a href="#evidencias" class="btn btn-sm btn-primary">Evidencias visuales</a>
       </div>
     </section>
 
-    <!-- Tabla comparativa de alternativas -->
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">Comparativa de principales alternativas</h2>
-        <div class="table-responsive">
-          <table class="table table-bordered table-striped align-middle mb-0">
-            <thead class="table-dark">
-              <tr>
-                <th>Herramienta / Plataforma</th>
-                <th>Tipo</th>
-                <th>Características clave</th>
-                <th>Ventajas</th>
-                <th>Desventajas</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>GitLab</strong></td>
-                <td>Plataforma Git (Nube y Autoalojada)</td>
-                <td>Repositorios Git, <em>Merge Requests</em>, gestión de incidencias y CI/CD integrado en un mismo entorno.</td>
-                <td>Muy completo para DevOps y ofrece versión comunitaria autoalojable.</td>
-                <td>Interfaz más cargada y mayor consumo de recursos si se instala en servidor propio.</td>
-              </tr>
-              <tr>
-                <td><strong>Bitbucket</strong></td>
-                <td>Plataforma Git en la nube</td>
-                <td>Alojamiento Git orientado a equipos con integración nativa con Jira y Trello (ecosistema Atlassian).</td>
-                <td>Excelente trazabilidad entre tareas/tickets y ramas de código.</td>
-                <td>Comunidad abierta menor que GitHub y límites estrictos en planes gratuitos para equipos grandes.</td>
-              </tr>
-              <tr>
-                <td><strong>Gitea / Forgejo</strong></td>
-                <td>Plataforma Git autoalojada (ligera)</td>
-                <td>Servidor Git abierto, rápido y de bajo consumo escrito en Go con interfaz web y control de permisos.</td>
-                <td>Fácil de desplegar en servidores modestos o redes locales con privacidad total.</td>
-                <td>Requiere administración, respaldos y actualizaciones por cuenta propia.</td>
-              </tr>
-              <tr>
-                <td><strong>Apache Subversion (SVN)</strong></td>
-                <td>Control de versiones centralizado</td>
-                <td>Repositorio único central con números de revisión secuenciales y control granular por carpetas.</td>
-                <td>Modelo sencillo de entender y buen manejo de permisos sobre directorios específicos.</td>
-                <td>Dependencia constante del servidor central y creación/fusión de ramas más lenta que en Git.</td>
-              </tr>
-              <tr>
-                <td><strong>Mercurial (Hg)</strong></td>
-                <td>Control de versiones distribuido</td>
-                <td>Motor distribuido multiplataforma con comandos directos y flujo similar a Git.</td>
-                <td>Curva de aprendizaje amigable y sintaxis consistente.</td>
-                <td>Menor ecosistema de herramientas y plataformas modernas frente a Git.</td>
-              </tr>
-            </tbody>
-          </table>
+    <section id="control-versiones" class="mb-5">
+      <h2 class="h4 fw-bold mb-3">1. Software de control de versiones: alternativas a Git</h2>
+      <p class="small text-muted mb-4">
+        Programa que registra los cambios de archivos a lo largo del tiempo para conservar el historial del código fuente, identificar autorías, comparar versiones, recuperar estados anteriores y coordinar el trabajo colaborativo.
+      </p>
+
+      <div class="table-responsive bg-white rounded shadow-sm border mb-4">
+        <table class="table table-bordered mb-0 small">
+          <thead class="table-light">
+            <tr>
+              <th>Tipo</th>
+              <th>Funcionamiento</th>
+              <th>Ejemplos</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Distribuido</strong></td>
+              <td>Cada integrante mantiene una copia local del repositorio y su historial; puede trabajar sin conexión y sincronizar después.</td>
+              <td>Mercurial, Bazaar / Breezy y Fossil</td>
+            </tr>
+            <tr>
+              <td><strong>Centralizado</strong></td>
+              <td>Existe un repositorio central con el historial principal; los usuarios obtienen una copia de trabajo y envían cambios al servidor.</td>
+              <td>Subversion (SVN), Perforce Helix Core y TFVC</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="h5 fw-bold mb-3">Distribuidos</h3>
+
+      <article class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Mercurial (hg)</h4>
+          <p class="small"><strong>Definición:</strong> Sistema libre y distribuido de control de versiones donde cada clon conserva el historial del proyecto, pensado para ser rápido, multiplataforma y ampliable mediante extensiones.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Repositorios completos en cada clon.</li>
+            <li>Commits, ramas, fusiones y comparación de revisiones.</li>
+            <li>Extensiones, CLI e interfaz web para repositorios.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Trabajo sin conexión, historial local, retorno sencillo a versiones anteriores y comandos consistentes.</td>
+                  <td>Comunidad y ecosistema de alojamiento más pequeños que Git; requiere aprender comandos propios.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Bazaar (relacionado con Breezy)</h4>
+          <p class="small"><strong>Definición:</strong> Sistema distribuido de control de versiones con flujos flexibles cuyo desarrollo continúa en Breezy, manteniendo compatibilidad con formatos y protocolos de Git y Bazaar.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Control distribuido con historial de cambios, ramas y combinación.</li>
+            <li>Compatibilidad de Breezy con formatos y protocolos de Git y Bazaar.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Trabajo distribuido, flexibilidad e interoperabilidad con formatos compatibles.</td>
+                  <td>Menor presencia actual de Bazaar como proyecto independiente y transición hacia Breezy.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm mb-4">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Fossil</h4>
+          <p class="small"><strong>Definición:</strong> Sistema distribuido de gestión de versiones autocontenido que reúne historial de código, seguimiento de errores, wiki, foro e interfaz web integrada.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Repositorios distribuidos con interfaz web incorporada.</li>
+            <li>Seguimiento de errores, wiki, foro y documentación técnica.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Integra varias herramientas de proyecto en un entorno compacto con CLI y web.</td>
+                  <td>Menor ecosistema e integraciones externas que Git; comandos y flujos distintos.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <h3 class="h5 fw-bold mb-3">Centralizados</h3>
+
+      <article class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Subversion (SVN)</h4>
+          <p class="small"><strong>Definición:</strong> Sistema libre y centralizado donde los cambios se guardan en un repositorio central y los integrantes operan sobre copias de trabajo.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Repositorio central, commits atómicos, ramas y etiquetas.</li>
+            <li>Propiedades versionadas, bloqueo opcional de archivos y resolución de conflictos.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Modelo central claro, permisos desde el servidor y buen soporte para archivos y directorios.</td>
+                  <td>Depende del servidor para muchas operaciones y ofrece ramas menos flexibles que los sistemas distribuidos.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Perforce Helix Core (P4)</h4>
+          <p class="small"><strong>Definición:</strong> Sistema de control de versiones centralizado orientado a equipos y proyectos de gran escala que manejan código y archivos binarios pesados.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Servidor central con control para archivos de texto y binarios.</li>
+            <li>Bloqueo exclusivo de archivos, permisos detallados, auditoría y replicación.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Maneja grandes volúmenes de archivos y activos binarios con bloqueo exclusivo.</td>
+                  <td>Administración compleja del servidor, posibles costos y exceso para proyectos pequeños.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Team Foundation Version Control (TFVC)</h4>
+          <p class="small"><strong>Definición:</strong> Sistema centralizado de la familia Azure DevOps en el que el servidor conserva el historial completo y los usuarios trabajan con versiones de archivos.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Historial en servidor, control de acceso y conjuntos de cambios.</li>
+            <li>Comparación, anotación y ramas basadas en rutas.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Integración con Azure DevOps y Visual Studio, permisos centrales y auditoría.</td>
+                  <td>Mayor dependencia del servidor y menor flexibilidad sin conexión que Git.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="plataformas" class="mb-5">
+      <h2 class="h4 fw-bold mb-3">2. Plataformas de alojamiento: alternativas a GitHub</h2>
+      <p class="small text-muted mb-4">
+        Servicios o aplicaciones para almacenar repositorios en un servidor, colaborar en equipo, revisar cambios, gestionar incidencias, controlar permisos y automatizar procesos.
+      </p>
+
+      <h3 class="h5 fw-bold mb-3">En la nube</h3>
+
+      <article class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">GitLab.com</h4>
+          <p class="small"><strong>Definición:</strong> Plataforma en la nube que integra repositorios Git con revisión de código, incidencias, planificación y automatización CI/CD.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Repositorios Git, ramas, merge requests e incidencias.</li>
+            <li>Pipelines CI/CD, planificación, usuarios y permisos.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Reúne varias etapas del desarrollo, CI/CD integrado y alojamiento administrado.</td>
+                  <td>Funciones según plan, curva inicial y dependencia de Internet y del proveedor.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Bitbucket Cloud</h4>
+          <p class="small"><strong>Definición:</strong> Servicio en la nube de Atlassian para repositorios Git enfocado en trabajo en equipo e integración con el ecosistema Atlassian.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Repositorios Git, pull requests, revisión de código y permisos.</li>
+            <li>Bitbucket Pipelines e integración con Jira.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Integración directa con Jira, revisión de código y gestión de equipos.</td>
+                  <td>Mayor valor vinculado al ecosistema Atlassian y límites según el plan.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm mb-4">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Codeberg</h4>
+          <p class="small"><strong>Definición:</strong> Plataforma comunitaria sin fines de lucro en la nube basada en Forgejo, orientada a proyectos de software libre y privacidad.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Alojamiento Git, pull requests, incidencias, wiki y páginas de proyectos.</li>
+            <li>Enfoque comunitario y de código abierto.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Enfoque en software libre, comunidad sin fines de lucro y orientación a privacidad.</td>
+                  <td>Enfocada en proyectos libres, con límites de capacidad compartida y menor alcance empresarial.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <h3 class="h5 fw-bold mb-3">Autoalojadas</h3>
+
+      <article class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Gitea</h4>
+          <p class="small"><strong>Definición:</strong> Servicio autoalojado ligero y de código abierto para repositorios Git con herramientas de colaboración y automatización.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Repositorios Git, usuarios, organizaciones, incidencias y pull requests.</li>
+            <li>Wiki, registro de paquetes y Gitea Actions.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ligero, multiplataforma, código abierto y control sobre los datos en servidor propio.</td>
+                  <td>Requiere mantenimiento, respaldos y seguridad por parte del administrador.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">Forgejo</h4>
+          <p class="small"><strong>Definición:</strong> Plataforma autoalojada de código abierto y gobernanza comunitaria para gestión de código y colaboración, base de Codeberg.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Repositorios Git, usuarios, pull requests, incidencias, wiki y proyectos.</li>
+            <li>Forgejo Actions y despliegue en servidor propio.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Software libre, gobernanza comunitaria y control de la infraestructura.</td>
+                  <td>Exige administración, actualizaciones y disponibilidad desde infraestructura propia.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="card-body">
+          <h4 class="h6 card-title fw-bold">GitLab Community Edition (CE) / GitLab Self-Managed</h4>
+          <p class="small"><strong>Definición:</strong> Edición abierta y autoalojable de GitLab (actualmente documentada bajo GitLab Self-Managed) para desplegar la plataforma en infraestructura propia.</p>
+          <p class="small fw-bold mb-1">Características:</p>
+          <ul class="small">
+            <li>Repositorios Git, merge requests, incidencias, gestión de proyectos y CI/CD.</li>
+            <li>Usuarios, grupos, permisos e instalación en servidores propios.</li>
+          </ul>
+          <p class="small fw-bold mb-1">Ventajas y desventajas:</p>
+          <div class="table-responsive">
+            <table class="table table-sm table-bordered mb-0 small">
+              <thead class="table-light">
+                <tr><th>Ventajas</th><th>Desventajas</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Amplio conjunto de herramientas integradas y control interno de datos y repositorios.</td>
+                  <td>Mayor consumo de recursos y complejidad de instalación y mantenimiento.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="evidencias">
+      <h2 class="h4 fw-bold mb-3">Evidencias visuales (sitio web, registro e instalación)</h2>
+      <p class="small text-muted mb-3">
+        Guarda tus capturas en <code>img/</code> para mostrarlas aquí junto con las referencias de Mercurial, GitLab y Gitea.
+      </p>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h6 card-title fw-bold">Mercurial (sitio e instalación)</h3>
+              <img src="img/mercurial-evidencia.png" class="img-fluid rounded border mb-2" alt="Evidencia de Mercurial">
+              <p class="small text-muted mb-0">Sitio oficial e instalador/verificación local.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h6 card-title fw-bold">GitLab.com (sitio y registro)</h3>
+              <img src="img/gitlab-evidencia.png" class="img-fluid rounded border mb-2" alt="Evidencia de GitLab">
+              <p class="small text-muted mb-0">Página principal y formulario de registro.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h6 card-title fw-bold">Gitea (sitio y configuración inicial)</h3>
+              <img src="img/gitea-evidencia.png" class="img-fluid rounded border mb-2" alt="Evidencia de Gitea">
+              <p class="small text-muted mb-0">Sitio oficial y asistente de configuración inicial.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
-
   </main>
 
   <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>

@@ -3,59 +3,212 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Práctica CSS y style</title>
+  <title>Práctica CSS y style · 14-9-2026</title>
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
   <style>
-    .caja-interna {
-      border-left: 5px solid #0d6efd;
-      background-color: #eef5ff;
-      padding: 1rem 1.25rem;
-      border-radius: 0.5rem;
+    .actividad-css p {
+      color: gold;
+      background-color: blue;
     }
-    .etiqueta-destacada {
-      color: #0a58ca;
-      font-weight: 700;
+
+    .actividad-css ul {
+      background-color: coral;
+    }
+
+    #Toño {
+      color: darkmagenta;
+      background-color: grey;
+    }
+
+    #autor1 {
+      color: green;
+    }
+
+    .frase {
+      color: olive;
+      background-color: cyan;
+    }
+
+    [href*="you"] {
+      background-color: darkmagenta;
+    }
+
+    .exito {
+      color: darkred;
+      background-color: aqua;
+    }
+
+    #Confucio {
+      color: darkorchid;
+      background-color: cornsilk;
+    }
+
+    #Albert {
+      color: black;
+      background-color: green;
+    }
+
+    #Aristoteles {
+      color: deeppink;
+      background-color: gold;
+    }
+
+    #Eleanor {
+      color: darkgoldenrod;
+      background-color: darkslategray;
+    }
+
+    .lenguaje {
+      font-weight: 600;
+    }
+
+    #html {
+      color: aqua;
+    }
+
+    #css {
+      color: blue;
+    }
+
+    #javascript {
+      color: gold;
+    }
+
+    #python {
+      color: crimson;
+    }
+
+    #java {
+      color: orange;
+    }
+
+    #csharp {
+      color: blueviolet;
+    }
+
+    #cpp {
+      color: green;
+    }
+
+    #php {
+      color: honeydew;
+    }
+
+    #ruby {
+      color: greenyellow;
+    }
+
+    #sql {
+      color: lightseagreen;
     }
   </style>
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Práctica CSS y style</h1>
-      <p class="text-light-emphasis mb-0">
-        Explicación y comparación entre estilos internos mediante la etiqueta <code>&lt;style&gt;</code> y estilos en línea con el atributo <code>style</code>.
-      </p>
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <span class="badge text-bg-primary">Práctica CSS · 14-9-2026</span>
     </div>
   </header>
 
-  <main class="container py-5">
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿Cómo se aplican estilos CSS dentro del mismo archivo HTML?</h2>
-        <ul class="mb-0">
-          <li><strong>Hoja de estilo interna (<code>&lt;style&gt;</code> en el <code>&lt;head&gt;</code>):</strong> permite definir selectores (clases, etiquetas o IDs) que se reutilizan en varios elementos de esa misma página sin repetir código.</li>
-          <li><strong>Estilo en línea (atributo <code>style="..."</code>):</strong> aplica propiedades CSS directamente sobre una única etiqueta HTML; tiene alta prioridad, pero dificulta el mantenimiento si se usa en exceso.</li>
-        </ul>
-      </div>
+  <main class="container py-5 actividad-css">
+    <section class="p-4 p-md-5 mb-4 bg-white rounded shadow-sm border">
+      <h1 class="display-6 fw-bold mb-2">Práctica CSS y style (14-9-2026)</h1>
+      <p class="lead text-muted mb-0">
+        Uso de estilos en línea, etiqueta <code>&lt;style&gt;</code>, selectores de etiqueta, ID, clase y atributo, 6 frases célebres y lista de 10 lenguajes de programación.
+      </p>
     </section>
 
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h5 fw-bold mb-3">1. Ejemplo usando regla interna en <code>&lt;style&gt;</code></h2>
-        <div class="caja-interna">
-          <p class="mb-0">
-            Este contenedor usa la clase <span class="etiqueta-destacada">.caja-interna</span> definida dentro de <code>&lt;style&gt;</code> para aplicar borde izquierdo, relleno y color de fondo.
-          </p>
-        </div>
-      </div>
-    </section>
+    <section class="row g-4">
+      <div class="col-12">
+        <article class="card shadow-sm">
+          <div class="card-body">
+            <h2 style="color: blue; background-color: gold;" class="p-2 rounded">
+              Formas de incorporar CSS en el HTML - Frases célebres
+            </h2>
 
-    <section class="card shadow-sm">
-      <div class="card-body">
-        <h2 class="h5 fw-bold mb-3">2. Ejemplo usando atributo en línea <code>style="..."</code></h2>
-        <p style="color: #146c43; font-weight: 600; background-color: #d1e7dd; padding: 0.85rem 1rem; border-radius: 0.5rem;" class="mb-0">
-          Este párrafo recibe <code>color</code>, <code>font-weight</code>, <code>background-color</code> y <code>padding</code> directamente en su atributo <code>style</code>.
-        </p>
+            <p style="color: darkviolet; background-color: chartreuse;" class="p-2 rounded">
+              “Solo sé que no sé nada.” — Sócrates
+            </p>
+
+            <p class="p-2 rounded">
+              “La vida es aquello que te va sucediendo mientras te empeñas en hacer otros planes.” — John Lennon
+            </p>
+
+            <p id="Toño" class="p-2 rounded">
+              Crocky el mejor pollo de Santa Cruz - Toño
+            </p>
+
+            <ul class="p-3 rounded">
+              <li id="autor1">toño</li>
+              <li>CROKY</li>
+            </ul>
+
+            <p class="frase p-2 rounded">
+              Pollos pampeños los mejores - mitio
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 my-3">
+              <a href="https://psicologiaymente.com/reflexiones/frases-famosas" target="_blank" rel="noopener noreferrer">Frases célebres</a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+              <a href="https://open.spotify.com/intl-es" target="_blank" rel="noopener noreferrer">Spotify</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-7">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold mb-3">6 frases célebres (selectores por ID y clase)</h2>
+
+            <p id="Confucio" class="p-2 rounded">
+              “La vida es simple, pero insistimos en hacerla complicada.” — Confucio
+            </p>
+
+            <p class="exito p-2 rounded">
+              “La verdadera sabiduría está en reconocer la propia ignorancia.” — Sócrates
+            </p>
+
+            <p class="exito p-2 rounded">
+              “El éxito es ir de fracaso en fracaso sin perder el entusiasmo.” — Winston Churchill
+            </p>
+
+            <p id="Albert" class="p-2 rounded">
+              “La vida es muy peligrosa. No por las personas que hacen el mal, sino por las que se sientan a ver lo que pasa.” — Albert Einstein
+            </p>
+
+            <p id="Aristoteles" class="p-2 rounded">
+              “Educar la mente sin educar el corazón no es educación en absoluto.” — Aristóteles
+            </p>
+
+            <p id="Eleanor" class="p-2 rounded mb-0">
+              “El futuro pertenece a quienes creen en la belleza de sus sueños.” — Eleanor Roosevelt
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-5">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold mb-3">Lenguajes de programación (10)</h2>
+            <ul class="p-3 rounded mb-0">
+              <li id="html" class="lenguaje">HTML</li>
+              <li id="css" class="lenguaje">CSS</li>
+              <li id="javascript" class="lenguaje">JavaScript</li>
+              <li id="python" class="lenguaje">Python</li>
+              <li id="java" class="lenguaje">Java</li>
+              <li id="csharp" class="lenguaje">C#</li>
+              <li id="cpp" class="lenguaje">C++</li>
+              <li id="php" class="lenguaje">PHP</li>
+              <li id="ruby" class="lenguaje">Ruby</li>
+              <li id="sql" class="lenguaje">SQL</li>
+            </ul>
+          </div>
+        </article>
       </div>
     </section>
   </main>

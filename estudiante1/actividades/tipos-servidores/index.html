@@ -3,70 +3,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tipos de Servidores</title>
+  <title>Tipos de Servidores · Servidor de Virtualización</title>
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Tipos de Servidores</h1>
-      <p class="text-light-emphasis mb-0">
-        Concepto de servidor, funcionamiento en red y clasificación según el servicio que prestan.
-      </p>
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <span class="badge text-bg-primary">Grupo 10 · Servidor de Virtualización</span>
     </div>
   </header>
 
   <main class="container py-5">
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿Qué es un servidor y cómo funciona?</h2>
-        <p class="text-muted mb-0">
-          Un <strong>servidor</strong> es un equipo físico o virtual configurado con software especializado para escuchar peticiones de otros programas llamados <em>clientes</em> a través de una red (local o Internet) y devolver una respuesta o recurso solicitado. Dependiendo de la tarea que cumplen, se dividen en distintos tipos especializados.
-        </p>
-      </div>
+    <section class="p-4 p-md-5 mb-4 bg-white rounded shadow-sm border">
+      <h1 class="display-6 fw-bold mb-2">Servidor de Virtualización</h1>
+      <p class="lead text-muted mb-3">
+        Investigación sobre el tipo de servidor asignado (Grupo 10): definiciones, hipervisores, protocolos, software, instalación, aplicaciones, seguridad, ventajas y desventajas.
+      </p>
+      <p class="mb-0">
+        <strong>Integrantes:</strong> Matias Felipe Rico Rojas y Farid Nawaf Suarez
+      </p>
     </section>
 
-    <section class="card shadow-sm">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">Principales tipos de servidores</h2>
-        <div class="table-responsive">
-          <table class="table table-bordered table-striped align-middle mb-0">
-            <thead class="table-dark">
-              <tr>
-                <th>Tipo de servidor</th>
-                <th>Qué hace y para qué se usa</th>
-                <th>Software / Ejemplos</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Servidor Web</strong></td>
-                <td>Almacena archivos HTML, CSS, JavaScript e imágenes y los entrega al navegador mediante los protocolos HTTP y HTTPS.</td>
-                <td>Apache HTTP Server, Nginx, Microsoft IIS</td>
-              </tr>
-              <tr>
-                <td><strong>Servidor de Aplicaciones</strong></td>
-                <td>Ejecuta la lógica del programa en el backend, procesa formularios, sesiones y conecta con bases de datos antes de responder.</td>
-                <td>Node.js, Apache Tomcat, Gunicorn</td>
-              </tr>
-              <tr>
-                <td><strong>Servidor de Base de Datos</strong></td>
-                <td>Gestiona el almacenamiento, consulta, actualización y seguridad de grandes volúmenes de información estructurada.</td>
-                <td>MySQL, Microsoft SQL Server, PostgreSQL</td>
-              </tr>
-              <tr>
-                <td><strong>Servidor DNS</strong></td>
-                <td>Traduce nombres de dominio legibles (como <code>ejemplo.com</code>) en direcciones IP numéricas para ubicar el servidor destino.</td>
-                <td>BIND, Cloudflare DNS, Windows DNS</td>
-              </tr>
-              <tr>
-                <td><strong>Servidor de Archivos y Correo</strong></td>
-                <td>Centraliza documentos compartidos en red (FTP/SMB) o gestiona el envío y recepción de correos electrónicos (SMTP/IMAP).</td>
-                <td>FileZilla Server, Samba, Postfix</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+    <section class="row g-4">
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Definiciones</h2>
+            <p class="text-muted small mb-2">
+              La virtualización permite ejecutar múltiples sistemas operativos y aplicaciones sobre un mismo equipo físico mediante máquinas virtuales (VMs) independientes. Un servidor de virtualización actúa como plataforma central que aloja y administra estas VMs, distribuyendo CPU, memoria RAM, almacenamiento y red a través de un hipervisor.
+            </p>
+            <p class="small mb-0">
+              <strong>Conceptos clave:</strong> el equipo anfitrión (host) es el hardware físico real, mientras que la máquina invitada o huésped (guest) es el sistema operativo virtualizado con recursos asignados y red propia.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Protocolos asociados</h2>
+            <p class="text-muted small mb-2">
+              Para administrar hosts, redes virtuales, almacenamiento y acceso remoto en entornos virtualizados se emplean distintos protocolos según la plataforma:
+            </p>
+            <ul class="small mb-0">
+              <li><strong>HTTPS / TLS (443) y SSH (22):</strong> administración web segura, APIs de hipervisor y consola remota.</li>
+              <li><strong>RDP (3389) y VNC / SPICE:</strong> acceso gráfico a máquinas virtuales invitadas.</li>
+              <li><strong>NFS, iSCSI y SMB:</strong> acceso a almacenamiento compartido para discos virtuales y migraciones.</li>
+              <li><strong>VLAN (802.1Q) y VXLAN:</strong> segmentación y encapsulamiento de redes virtuales.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Software común e instalación rápida</h2>
+            <p class="small mb-1"><strong>Tipo 1 (Bare Metal):</strong> VMware ESXi, Microsoft Hyper-V Server, Proxmox VE y Citrix Hypervisor.</p>
+            <p class="small mb-3"><strong>Tipo 2 (Hosted):</strong> Oracle VirtualBox, VMware Workstation, Parallels Desktop y QEMU.</p>
+            <p class="small fw-bold mb-1">Guía rápida de instalación (hipervisor / máquina virtual):</p>
+            <ol class="small mb-0">
+              <li>Verificar en BIOS/UEFI que la virtualización por hardware (Intel VT-x o AMD-V) esté habilitada.</li>
+              <li>Instalar el hipervisor o software de virtualización y preparar el almacenamiento (SSD/NVMe).</li>
+              <li>Crear la máquina virtual asignando núcleos de CPU, memoria RAM, disco virtual y adaptador de red.</li>
+              <li>Montar la imagen ISO del sistema operativo invitado, completar la instalación y configurar el acceso.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Aplicaciones en el mundo real</h2>
+            <ul class="small mb-0">
+              <li><strong>Centros de datos:</strong> consolidación de múltiples servicios en menos equipos físicos.</li>
+              <li><strong>Empresas:</strong> servidores de archivos, bases de datos y aplicaciones corporativas aisladas.</li>
+              <li><strong>Educación y desarrollo:</strong> laboratorios virtuales y pruebas en distintos sistemas operativos sin particionar el equipo principal.</li>
+              <li><strong>Computación en la nube:</strong> base de infraestructuras de nube pública y privada.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Seguridad</h2>
+            <p class="small mb-2">
+              <strong>Riesgos y vulnerabilidades:</strong> fuga o escape del hipervisor (VM escape), sobreasignación o agotamiento de recursos entre VMs, exposición de consolas de administración, malware dentro de sistemas invitados (como sistemas antiguos) o fallos del servidor físico que afecten a todas las VMs alojadas.
+            </p>
+            <p class="small mb-0">
+              <strong>Medidas de protección:</strong> mantener hipervisores y sistemas invitados actualizados, aislar redes con VLANs y firewalls, limitar accesos administrativos, realizar snapshots y respaldos periódicos, y dimensionar bien los recursos.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Ventajas y desventajas</h2>
+            <p class="small mb-1">
+              <strong>Ventajas:</strong> optimización de hardware, reducción de costos en equipos, energía, refrigeración y mantenimiento, escalabilidad rápida, snapshots/respaldos y aislamiento entre entornos.
+            </p>
+            <p class="small mb-0">
+              <strong>Desventajas:</strong> requiere hardware potente y reparto de recursos entre host y VMs (menor rendimiento nativo o en cargas gráficas/3D pesadas), conocimientos técnicos, costos de licenciamiento en soluciones empresariales y punto único de fallo si cae el host físico.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12">
+        <article class="card shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Video en línea y materiales del trabajo</h2>
+            <img src="img/video.png" alt="">
+            <p class="small text-muted mb-3">
+              Video de referencia sobre virtualización y máquinas virtuales (<em>Tecnología con Berto</em>):
+            </p>
+            <a href="http://www.youtube.com/watch?v=wzzIaBof5qo" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-danger me-2 mb-2">
+              Ver video en YouTube
+            </a>
+            <a href="C:\Users\matia\Documents\portafolio-web\estudiante1\actividades\tipos-servidores\img\diapo.png" class="btn btn-sm btn-outline-secondary mb-2">
+              Vista de la diapositiva
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12">
+        <article class="card shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Fuentes consultadas</h2>
+            <ul class="small mb-0">
+              <li>Informe y presentación elaborados sobre Servidor de Virtualización (<em>Servidor de Virtualización.docx</em> y <em>Servidor-de-Virtualizacion 1.pptx</em>).</li>
+              <li>Video educativo: <em>Aprende que es una maquina virtual y que es la virtualizacion</em> — Canal Tecnología con Berto (<code>https://youtu.be/wzzIaBof5qo</code>).</li>
+              <li>Documentación técnica y de referencia de hipervisores y redes (VMware, Microsoft Hyper-V, Proxmox VE, VirtualBox).</li>
+            </ul>
+          </div>
+        </article>
       </div>
     </section>
   </main>

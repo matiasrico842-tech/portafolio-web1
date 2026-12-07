@@ -3,58 +3,85 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sitio web de servicios colaborativo</title>
+  <title>Trabajo colaborativo · Sitio web de servicios</title>
   <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
 </head>
 <body class="bg-light">
-  <header class="bg-dark text-white py-4 border-bottom">
-    <div class="container">
-      <h1 class="h2 fw-bold mb-1">Sitio web de servicios colaborativo</h1>
-      <p class="text-light-emphasis mb-0">
-        Desarrollo colaborativo en pareja sobre un servicio de autolavado mediante ramas y commits en GitHub.
-      </p>
+  <header class="bg-dark text-white py-3 border-bottom">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="navbar-brand fw-bold text-white text-decoration-none mb-0" href="../../index.html">
+        &larr; Portafolio Estudiante 1
+      </a>
+      <a href="https://github.com/faridnwf/Autolavado-Farid-Matias" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light">
+        Repositorio en GitHub
+      </a>
     </div>
   </header>
 
   <main class="container py-5">
-    <!-- Explicación de la dinámica colaborativa -->
-    <section class="card shadow-sm mb-4">
-      <div class="card-body">
-        <h2 class="h4 fw-bold mb-3">¿En qué consiste esta práctica colaborativa?</h2>
-        <p class="text-muted">
-          Esta actividad se realizó en equipo de <strong>2 estudiantes</strong> trabajando sobre un único proyecto web enfocado en un servicio fuera del área tecnológica: un <strong>autolavado</strong>. El objetivo fue aplicar el flujo colaborativo de Git y GitHub mediante ramas independientes, integración de cambios y registro ordenado de <em>commits</em>.
-        </p>
-        <h3 class="h5 fw-bold mb-2">Flujo de trabajo aplicado en Git y GitHub</h3>
-        <ul class="mb-3">
-          <li><strong>Repositorio compartido:</strong> se creó un único repositorio en GitHub donde ambos integrantes colaboraron sobre la estructura del sitio del autolavado.</li>
-          <li><strong>Trabajo por ramas:</strong> cada integrante trabajó en su propia rama para desarrollar sus secciones y funcionalidades sin sobrescribir los cambios del compañero.</li>
-          <li><strong>Integración:</strong> una vez verificados los cambios en cada rama, se integraron a la rama principal (<code>main</code>) manteniendo el historial de aportaciones de ambos.</li>
-        </ul>
-        <pre class="bg-dark text-white p-3 rounded mb-0"><code>git checkout main
-git pull origin main
-git checkout -b rama-integrante
-git add .
-git commit -m "Agrega seccion y estilos del servicio de autolavado"
-git push -u origin rama-integrante</code></pre>
+    <section class="p-4 p-md-5 mb-4 bg-white rounded shadow-sm border">
+      <h1 class="display-6 fw-bold mb-2">Sitio web de servicios colaborativo · Autolavado</h1>
+      <p class="lead text-muted mb-3">
+        Proyecto colaborativo en GitHub sobre un servicio fuera del área tecnológica (autolavado y detallado automotriz), con página principal, vistas de servicios, ramas de trabajo y publicación conjunta.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="https://github.com/faridnwf/Autolavado-Farid-Matias" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-dark">
+          faridnwf/Autolavado-Farid-Matias
+        </a>
+        <a href="img/" class="btn btn-sm btn-outline-secondary">
+          Carpeta img/
+        </a>
       </div>
     </section>
 
-    <!-- Descripción del servicio desarrollado (Autolavado) -->
-    <section class="card shadow-sm">
-      <div class="card-body">
-        <div class="row g-4 align-items-center">
-          <div class="col-md-7">
-            <span class="badge text-bg-primary mb-2">Trabajo en equipo · 2 integrantes</span>
-            <h2 class="h4 fw-bold mb-2">Servicio de Autolavado</h2>
-            <p class="text-muted">
-              Sitio web informativo y de presentación para un servicio de lavado y limpieza automotriz, organizado en secciones claras para mostrar sus paquetes de limpieza, atención al cliente e información general del negocio.
-            </p>
-            <ul class="mb-0">
-              <li><strong>Integrante 1:</strong> estructura base del sitio, navegación, presentación principal y secciones informativas del autolavado.</li>
-              <li><strong>Integrante 2:</strong> catálogo de paquetes de lavado, detalles del servicio, estilos complementarios e interactividad.</li>
-            </ul>
+    <section class="row g-4 mb-4">
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Flujo colaborativo con Git y GitHub</h2>
+            <ol class="small mb-0">
+              <li>Creación de la base inicial del proyecto (<code>index.html</code>, <code>style.css</code> y <code>script.js</code>) y subida al repositorio en GitHub.</li>
+              <li>Clonación local con <code>git clone</code>, actualización en <code>main</code> (<code>git checkout main</code> y <code>git pull origin main</code>) y creación de rama (<code>git checkout -b feat/detalleservicio1</code>).</li>
+              <li>Desarrollo de las secciones de servicios, commits locales y envío de cambios a su rama en GitHub.</li>
+            </ol>
           </div>
-        </div>
+        </article>
+      </div>
+
+      <div class="col-md-6">
+        <article class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 card-title fw-bold">Detallado Interior y Tapicería</h2>
+            <p class="small text-muted mb-3">
+              Limpieza profunda de asientos, alfombras, tablero y eliminación de olores para el vehículo.
+            </p>
+            <img src="img/servicio1-autolavado1.png" onerror="this.src='https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800'" alt="Limpieza y cuidado de vehículo" class="img-fluid rounded border mb-3" style="max-height: 200px; width: 100%; object-fit: cover;">
+
+            <div class="table-responsive">
+              <table class="table table-sm table-bordered mb-0 small">
+                <thead class="table-light">
+                  <tr>
+                    <th>Plan</th>
+                    <th>Incluye</th>
+                    <th>Precio</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Interior Básico</td>
+                    <td>Aspirado profundo, limpieza de tablero, vidrios y aromatizado</td>
+                    <td>Bs 60</td>
+                  </tr>
+                  <tr>
+                    <td>Tapicería Completa</td>
+                    <td>Desmanchado de asientos y techo, vaporizado y acondicionador</td>
+                    <td>Bs 130</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
   </main>
